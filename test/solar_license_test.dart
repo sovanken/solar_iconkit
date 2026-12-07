@@ -4,7 +4,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:solar_iconkit/solar_iconkit.dart';
 
 void main() {
-  testWidgets('building a SolarIcon puts the CC BY 4.0 notice on the '
+  testWidgets(
+      'building a SolarIcon puts the CC BY 4.0 notice on the '
       'licenses page', (tester) async {
     await tester.pumpWidget(
       const Directionality(

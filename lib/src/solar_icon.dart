@@ -72,10 +72,8 @@ class SolarIcon extends StatelessWidget {
     this.alignment = Alignment.center,
     this.blendMode = BlendMode.srcIn,
     this.shadows,
-  }) : assert(
-         opacity >= 0.0 && opacity <= 1.0,
-         'SolarIcon.opacity must be between 0.0 and 1.0',
-       );
+  }) : assert(opacity >= 0.0 && opacity <= 1.0,
+            'SolarIcon.opacity must be between 0.0 and 1.0');
 
   /// The base icon name, for example `'home-2'`. Use [SolarIcons] constants
   /// for autocomplete-safe references.
@@ -280,10 +278,7 @@ class SolarIcon extends StatelessWidget {
 
   /// Renders a solid-color copy of the icon for use as a shadow layer.
   Widget _shadowLayer(
-    SolarIconStyle style,
-    double dimension,
-    Color shadowColor,
-  ) {
+      SolarIconStyle style, double dimension, Color shadowColor) {
     return SizedBox.square(
       dimension: dimension,
       child: SvgPicture.asset(
@@ -309,29 +304,15 @@ class SolarIcon extends StatelessWidget {
       ..add(ColorProperty('color', color, defaultValue: null))
       ..add(DoubleProperty('opacity', opacity, defaultValue: 1.0))
       ..add(StringProperty('semanticLabel', semanticLabel, defaultValue: null))
-      ..add(
-        FlagProperty(
-          'matchTextDirection',
+      ..add(FlagProperty('matchTextDirection',
           value: matchTextDirection,
           ifTrue: 'matches text direction',
-          defaultValue: false,
-        ),
-      )
+          defaultValue: false))
       ..add(EnumProperty<BoxFit>('fit', fit, defaultValue: BoxFit.contain))
-      ..add(
-        DiagnosticsProperty<AlignmentGeometry>(
-          'alignment',
-          alignment,
-          defaultValue: Alignment.center,
-        ),
-      )
-      ..add(
-        EnumProperty<BlendMode>(
-          'blendMode',
-          blendMode,
-          defaultValue: BlendMode.srcIn,
-        ),
-      )
+      ..add(DiagnosticsProperty<AlignmentGeometry>('alignment', alignment,
+          defaultValue: Alignment.center))
+      ..add(EnumProperty<BlendMode>('blendMode', blendMode,
+          defaultValue: BlendMode.srcIn))
       ..add(IterableProperty<Shadow>('shadows', shadows, defaultValue: null));
   }
 }
