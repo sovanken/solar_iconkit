@@ -169,7 +169,7 @@ dependencies:
   solar_iconkit:
     git:
       url: git@github.com:sovanken/solar_iconkit.git
-      ref: v2.0.0                 # a tag, branch, or commit SHA
+      ref: v2.1.0                 # a tag, branch, or commit SHA
 ```
 
 **When to use:** package has its own repo, multiple consumers on different machines.
@@ -191,7 +191,7 @@ dependency_overrides:
 
 **When to use:** you want the safety of pinned versions in production but zero friction while making package changes locally.
 
-**Caveats:** the override must be removed (or ignored via `dev` groups) before shipping to CI/production. Commit the override in a `pubspec_overrides.yaml` file that CI does not use, to keep `pubspec.yaml` clean.
+**Caveats:** an override in `pubspec.yaml` applies everywhere, including CI and release builds, so it must not be committed. Put it in a `pubspec_overrides.yaml` next to `pubspec.yaml` instead (same `dependency_overrides:` key) and add that file to `.gitignore`. Pub picks it up locally, and CI resolves the pinned pub.dev version.
 
 ### After installing
 
@@ -298,27 +298,36 @@ There is no `init()` call, no font loading, no asset path to remember, and no `f
 ```dart
 const SolarIcon(
   String name, {
-  SolarIconStyle style = SolarIconStyle.linear,
-  double size = 24,
-  Color? color,
-  String? semanticLabel,
   Key? key,
+  SolarIconStyle? style,            // null: nearest SolarIconTheme, then linear
+  double? size,                     // null: IconTheme size, then 24
+  Color? color,                     // null: IconTheme color, then Color(0xDD000000)
+  double opacity = 1.0,
+  String? semanticLabel,
+  TextDirection? textDirection,
+  bool matchTextDirection = false,
+  BoxFit fit = BoxFit.contain,
+  AlignmentGeometry alignment = Alignment.center,
+  BlendMode blendMode = BlendMode.srcIn,
+  List<Shadow>? shadows,
 })
 ```
 
-| Parameter            | Type                | Default                                                      | Description                                                                                                                                                                                                                                            |
-| -------------------- | ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `name` (positional)  | `String`            | required                                                     | Base icon name, for example `'home-2'`. Use [`SolarIcons`](#solaricons-constants) constants for autocomplete. Any string is accepted, but if the SVG does not exist a blank space is rendered at build time (see [Troubleshooting](#troubleshooting)). |
-| `style`              | `SolarIconStyle`    | `SolarIconStyle.linear`                                      | Which of the six visual styles to render.                                                                                                                                                                                                              |
-| `size`               | `double?`           | `null` (inherits from `IconTheme`, then 24)                  | Width and height in logical pixels. The SVG scales uniformly, so any positive value stays crisp.                                                                                                                                                       |
-| `color`              | `Color?`            | `null` (inherits from `IconTheme`, then `Color(0xDD000000)`) | Fill/stroke color, applied via `ColorFilter.mode(..., BlendMode.srcIn)`.                                                                                                                                                                               |
-| `opacity`            | `double`            | `1.0`                                                        | Multiplier on top of `color`'s alpha. Combined with `IconTheme.opacity`. Asserted to be in `[0.0, 1.0]`.                                                                                                                                               |
-| `semanticLabel`      | `String?`           | `null`                                                       | Read by screen readers. When null, the icon is wrapped in `ExcludeSemantics` so decorative usages are silent.                                                                                                                                          |
-| `matchTextDirection` | `bool`              | `false`                                                      | Mirror the icon horizontally under RTL. Set true for directional icons like arrows.                                                                                                                                                                    |
-| `textDirection`      | `TextDirection?`    | `null`                                                       | Explicit direction override; falls back to `Directionality.of(context)`.                                                                                                                                                                               |
-| `fit`                | `BoxFit`            | `BoxFit.contain`                                             | How the SVG is inscribed in its size box.                                                                                                                                                                                                              |
-| `alignment`          | `AlignmentGeometry` | `Alignment.center`                                           | Alignment within the size box.                                                                                                                                                                                                                         |
-| `key`                | `Key?`              | `null`                                                       | Standard Flutter widget key.                                                                                                                                                                                                                           |
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` (positional) | `String` | required | Base icon name, for example `'home-2'`. Use [`SolarIcons`](#solaricons-constants) constants for autocomplete. Retired names are redirected. An unknown name throws a `FlutterError` in debug builds and renders as empty space in release builds (see [Troubleshooting](#troubleshooting)). |
+| `style` | `SolarIconStyle?` | `null` (nearest `SolarIconTheme`, then `linear`) | Which of the six visual styles to render. |
+| `size` | `double?` | `null` (inherits from `IconTheme`, then 24) | Width and height in logical pixels. The SVG scales uniformly, so any positive value stays crisp. |
+| `color` | `Color?` | `null` (inherits from `IconTheme`, then `Color(0xDD000000)`) | Fill/stroke color, applied via `ColorFilter.mode(color, blendMode)`. |
+| `opacity` | `double` | `1.0` | Multiplier on top of `color`'s alpha. Combined with `IconTheme.opacity`. Asserted to be in `[0.0, 1.0]`. |
+| `semanticLabel` | `String?` | `null` | Read by screen readers. When null, the icon is wrapped in `ExcludeSemantics` so decorative usages are silent. |
+| `matchTextDirection` | `bool` | `false` | Mirror the icon horizontally under RTL. Set true for directional icons like arrows. |
+| `textDirection` | `TextDirection?` | `null` | Explicit direction override; falls back to `Directionality.of(context)`. |
+| `fit` | `BoxFit` | `BoxFit.contain` | How the SVG is inscribed in its size box. |
+| `alignment` | `AlignmentGeometry` | `Alignment.center` | Alignment within the size box. |
+| `blendMode` | `BlendMode` | `BlendMode.srcIn` | How `color` is composited onto the SVG. `srcIn` recolors while keeping alpha; `BlendMode.dst` disables recoloring. |
+| `shadows` | `List<Shadow>?` | `null` | Drop shadows painted as blurred, offset copies under the icon, like `Icon.shadows`. Keep the list short in scrolling contexts. |
+| `key` | `Key?` | `null` | Standard Flutter widget key. |
 
 **How coloring works internally.** The widget applies `ColorFilter.mode(color, BlendMode.srcIn)` to the rendered SVG. `srcIn` keeps the source alpha (so opacity is preserved) and replaces the source color with the chosen color. This is why duotone styles — which use `opacity="0.5"` on their secondary path — retain their two-tone effect while adopting your chosen base color.
 
@@ -440,7 +449,7 @@ Every name in `categories` is also in `all`. The reverse is not quite true: one 
 | `home`                  | `home`            | plain identifier                        |
 | `home-2`                | `home2`           | kebab-case to camelCase                 |
 | `alt-arrow-down`        | `altArrowDown`    | multi-word camelCase                    |
-| `4k`                    | `i4k`             | leading digit prefixed with `i`         |
+| `4k`                    | `i4k`             | leading digit prefixed with `i` (now a deprecated alias of `fourK`) |
 | `case`                  | `caseIcon`        | Dart reserved word suffixed with `Icon` |
 | `duplicate` (colliding) | `duplicate2`      | collision resolved with numeric suffix  |
 
@@ -579,7 +588,7 @@ FilledButton.icon(
 
 OutlinedButton.icon(
   onPressed: onShare,
-  icon: SolarIcon(SolarIcons.shareLinear, size: 18),
+  icon: SolarIcon(SolarIcons.share, size: 18),
   label: const Text('Share'),
 )
 ```
@@ -612,7 +621,7 @@ TextField(
   decoration: InputDecoration(
     prefixIcon: Padding(
       padding: const EdgeInsets.all(12),
-      child: SolarIcon(SolarIcons.magnifer, size: 18),
+      child: SolarIcon(SolarIcons.magnifier, size: 18),
     ),
     suffixIcon: IconButton(
       icon: SolarIcon(SolarIcons.closeCircle, size: 18),
@@ -680,7 +689,7 @@ NavigationBar(
   destinations: [
     for (final (i, entry) in const [
       ('Home', SolarIcons.home2),
-      ('Search', SolarIcons.magnifer),
+      ('Search', SolarIcons.magnifier),
       ('Profile', SolarIcons.user),
     ].indexed)
       NavigationDestination(
@@ -890,18 +899,24 @@ class _IconPickerState extends State<IconPicker> {
 `flutter_svg` decodes each SVG the first time it is rendered. In a long list, initial decoding can cause single-frame jank. Precache the icons you know will appear:
 
 ```dart
-Future<void> precacheSolarIcons(BuildContext context, List<String> names, SolarIconStyle style) async {
-  for (final name in names) {
-    await precachePicture(
+import 'package:flutter_svg/flutter_svg.dart';
+
+Future<void> precacheSolarIcons(
+  BuildContext context,
+  List<String> names,
+  SolarIconStyle style,
+) {
+  return Future.wait([
+    for (final name in names)
       SvgAssetLoader(
-        'assets/icons/${style.folderName}/$name.svg',
-        packageName: 'solar_iconkit',
-      ),
-      context,
-    );
-  }
+        SolarIcon.assetPath(name, style),
+        packageName: SolarIcon.assetPackage,
+      ).loadBytes(context), // stores the bytes in flutter_svg's cache
+  ]);
 }
 ```
+
+Using `SolarIcon.assetPath` and `SolarIcon.assetPackage` keeps this working after you [reduce the bundle size](#reducing-bundle-size). This is the one place you import `flutter_svg` directly, so add it to your own `dependencies` (`flutter pub add flutter_svg`) to satisfy the `depend_on_referenced_packages` lint.
 
 Call from an `initState` or a route enter callback for icons visible in the first few screens.
 
@@ -1014,7 +1029,7 @@ Leave `style` unset there so `SolarIconTheme` still governs it.
 
 **Widget rebuilds are cheap.** `SolarIcon` is a `const` constructor and `SvgPicture.asset` is efficient to rebuild — the widget layer does not re-decode the SVG.
 
-**Bundle size**: about 6.1 MB of actual SVG bytes across all six styles (previous releases quoted 23 MB, which was a filesystem-block artefact, not the real footprint). See [Reducing bundle size](#reducing-bundle-size) to trim further.
+**Bundle size**: the full set ships every style by default. See [Reducing bundle size](#reducing-bundle-size) for the current figure and how to trim it.
 
 **Do not** put an icon's size in a value that changes every frame (for example a raw animation controller value) — that forces layout recalculation. If you need to animate size, do so with `TweenAnimationBuilder` at reasonable durations, or animate the container's scale via `Transform.scale`.
 
@@ -1066,9 +1081,9 @@ For consuming apps that mock icons in golden tests, wrap `SolarIcon` in a test-f
 
 ## Troubleshooting
 
-**The icon renders as an empty space.**
+**`SolarIcon received an unknown icon name` (debug), or an empty space (release).**
 
-Check that the icon name is correct. `SolarIcons.home2` resolves to `'home-2'`; typos silently produce a missing asset path. Programmatic usage should validate:
+The name is not in the catalog. In debug builds `SolarIcon` throws a `FlutterError` that points at the call site; release builds strip that check, so a bad name renders as empty space. Prefer `SolarIcons.<name>` constants, which the analyzer checks. Retired names are fine: they are redirected via `SolarIcons.legacyAliases`. Names that arrive at runtime (from a server, say) should be validated first:
 
 ```dart
 if (!SolarIcons.all.contains(name)) {
@@ -1111,16 +1126,19 @@ Verify you are passing a color from `Theme.of(context)` (a rebuild-tracked sourc
 solar_iconkit/
 ├── pubspec.yaml                            Package manifest and asset declarations.
 ├── README.md                               This document.
-├── LICENSE                                 MIT license with Solar attribution.
+├── LICENSE                                 MIT license for the package code.
+├── NOTICE                                  Third-party notice for the Solar icons.
 ├── CHANGELOG.md                            Versioned change history.
 ├── analysis_options.yaml                   Lint configuration.
-├── .gitignore
+├── bin/
+│   └── subset.dart                         `dart run solar_iconkit:subset`.
 ├── lib/
-│   ├── solar_iconkit.dart                    Public export barrel.
+│   ├── solar_iconkit.dart                  Public export barrel.
 │   └── src/
 │       ├── solar_icon.dart                 The SolarIcon widget.
 │       ├── solar_icon_style.dart           The SolarIconStyle enum.
-│       └── solar_iconkit_data.g.dart         Generated icon name constants.
+│       ├── solar_icon_theme.dart           SolarIconTheme.
+│       └── solar_iconkit_data.g.dart       Generated constants, aliases, categories.
 ├── assets/
 │   └── icons/
 │       ├── linear/                         Linear-style SVGs (1,721 files).
@@ -1130,7 +1148,10 @@ solar_iconkit/
 │       ├── line_duotone/                   Line-duotone-style SVGs.
 │       └── bold_duotone/                   Bold-duotone-style SVGs.
 ├── test/
-│   └── solar_icon_test.dart                Widget and unit tests.
+│   ├── solar_icon_test.dart                Widget and unit tests.
+│   ├── golden_test.dart                    Golden images for every style.
+│   └── readme_claims_test.dart             Keeps the README's numbers honest.
+├── tool/                                   Maintainer scripts (catalog sync, upstream check).
 └── example/
     ├── pubspec.yaml                        Example app manifest (path-depends on parent).
     ├── README.md                           Example app notes.
@@ -1143,15 +1164,17 @@ solar_iconkit/
 
 The package follows [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html):
 
-| Change                                                                 | Version bump             |
-| ---------------------------------------------------------------------- | ------------------------ |
-| Asset-only refresh (upstream tweaks with no name changes)              | Patch (`0.1.0 -> 0.1.1`) |
-| New icons added, existing behavior unchanged                           | Minor (`0.1.0 -> 0.2.0`) |
-| Renamed / removed constants, changed widget API, changed default style | Major (`0.1.0 -> 1.0.0`) |
+| Change | Version bump |
+| --- | --- |
+| Fixes with no catalog or API change | Patch (`2.1.0 -> 2.1.1`) |
+| Upstream sync: new icons, redraws, renames kept as `@Deprecated` aliases | Minor (`2.1.0 -> 2.2.0`) |
+| Removed constants, changed widget API, changed default style | Major (`2.1.0 -> 3.0.0`) |
+
+Upstream redraws ship in minor releases because a name never stops working, but the artwork under it can change. Each CHANGELOG entry lists every redrawn icon, so pin the previous version if you need the old drawing.
 
 Breaking changes require coordinated upgrades across every consumer. Prefer additive changes where possible; when a break is unavoidable, document the migration path in `CHANGELOG.md`.
 
-**Tagging discipline:** always cut a git tag for every published version (`git tag v0.1.1`). Consumers using the git dependency form should pin `ref:` to a tag, not a branch.
+**Tagging discipline:** always cut a git tag for every published version (`git tag v2.1.1`). Consumers using the git dependency form should pin `ref:` to a tag, not a branch.
 
 ---
 
