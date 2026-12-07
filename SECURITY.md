@@ -6,8 +6,8 @@ Only the latest minor version receives security fixes. Older versions are consid
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 0.3.x   | :white_check_mark: |
-| < 0.3   | :x:                |
+| 2.x     | :white_check_mark: |
+| < 2.0   | :x:                |
 
 ## Reporting a vulnerability
 
@@ -41,6 +41,7 @@ Please provide:
 - Renders bundled SVG assets from `flutter_svg` at runtime
 - No network requests, no file system writes, no dynamic code execution
 - No user input parsing beyond an icon name string
+- The optional `dart run solar_iconkit:subset` tool runs only on a developer's machine. It reads your Dart sources and writes SVG copies into the output folder you choose (`assets/solar` by default); nothing from it ships in your app beyond those SVGs
 
 Vulnerabilities in `flutter_svg` (our sole runtime dependency) should be reported to that project directly. This policy covers issues in code and assets shipped by `solar_iconkit`.
 
