@@ -1,4 +1,9 @@
-# solar_iconkit
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sovanken/solar_iconkit/main/media/logo-dark.png">
+    <img src="https://raw.githubusercontent.com/sovanken/solar_iconkit/main/media/logo-light.png" alt="solar_iconkit" width="420">
+  </picture>
+</p>
 
 [![CI](https://github.com/sovanken/solar_iconkit/actions/workflows/ci.yml/badge.svg)](https://github.com/sovanken/solar_iconkit/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/sovanken/solar_iconkit/branch/main/graph/badge.svg)](https://codecov.io/gh/sovanken/solar_iconkit)

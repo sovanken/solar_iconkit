@@ -34,3 +34,7 @@ example/macos/Pods/
 
 # Publishing artefacts
 /*.tar.gz
+
+# Brand assets — referenced from the README by absolute URL, so the
+# published archive does not need to carry them.
+media/
