@@ -143,9 +143,6 @@ final a = SolarIcon(SolarIcons.accumulator);
         expect(r.exitCode, 0, reason: '${r.stderr}');
         expect(_icons('linear'), {'car-battery'});
       },
-      skip: 'Known gap: the literal scan only accepts current names, so a '
-          'retired raw string is silently dropped and the tool exits 1 '
-          '("No icon usage found").',
     );
 
     test('--scan limits which directories are read', () async {
@@ -221,16 +218,16 @@ final b = SolarIcon(SolarIcons.bell);
       expect(_icons('linear'), {'heart'});
     });
 
-    test('re-running leaves folders of styles no longer selected', () async {
-      // Documents current behaviour: only the selected style folders are
-      // rewritten, so a dropped style keeps its old SVGs (README says the
-      // output folder is rewritten "from scratch").
+    test('re-running removes folders of styles no longer selected', () async {
       _source('lib/main.dart', 'final a = SolarIcon(SolarIcons.heart);');
       var r = await _run(['--styles', 'linear,bold']);
       expect(r.exitCode, 0, reason: '${r.stderr}');
+      // Anything else the app keeps in the output folder is left alone.
+      File('${_app.path}/assets/solar/README.txt').writeAsStringSync('mine');
       r = await _run(['--styles', 'linear']);
       expect(r.exitCode, 0, reason: '${r.stderr}');
-      expect(_folders(), {'linear', 'bold'});
+      expect(_folders(), {'linear'});
+      expect(File('${_app.path}/assets/solar/README.txt').existsSync(), isTrue);
     });
   });
 
@@ -291,13 +288,26 @@ final b = SolarIcon(SolarIcons.bell);
       expect(_folders(), isEmpty);
     });
 
-    test('unknown flags are silently ignored', () async {
-      // Documents current behaviour: there is no unknown-flag check, so a
-      // typo such as --style (singular) falls back to all six styles.
+    test('rejects an unknown flag such as a --style typo', () async {
       _source('lib/main.dart', 'final a = SolarIcon(SolarIcons.heart);');
-      final r = await _run(['--style', 'linear', '--bogus']);
-      expect(r.exitCode, 0, reason: '${r.stderr}');
-      expect(_folders(), hasLength(6));
+      final r = await _run(['--style', 'linear']);
+      expect(r.exitCode, 2);
+      expect(r.stderr, contains("Unknown argument '--style'"));
+      expect(_folders(), isEmpty);
+    });
+
+    test('rejects an option given without a value', () async {
+      _source('lib/main.dart', 'final a = SolarIcon(SolarIcons.heart);');
+      for (final args in [
+        ['--styles'],
+        ['--styles', '--all'],
+        ['--out='],
+      ]) {
+        final r = await _run(args);
+        expect(r.exitCode, 2, reason: '$args');
+        expect(r.stderr, contains('needs a value'), reason: '$args');
+      }
+      expect(_folders(), isEmpty);
     });
 
     test('exits 2 when solar_iconkit cannot be located', () async {
