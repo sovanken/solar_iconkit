@@ -8,6 +8,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'solar_icon_style.dart';
 import 'solar_icon_theme.dart';
 import 'solar_iconkit_data.g.dart';
+import 'solar_license.dart';
 
 const double _kDefaultIconSize = 24.0;
 const Color _kFallbackIconColor = Color(0xDD000000);
@@ -208,6 +209,8 @@ class SolarIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Credit the CC BY 4.0 icons on the app's licenses page (once).
+    ensureSolarLicenseRegistered();
     // Debug-only: validate that [name] refers to a real Solar icon. The
     // assert is stripped in release builds so this has zero production cost.
     // A typo throws a clear FlutterError with a stack trace pointing to the
