@@ -1,10 +1,9 @@
 // Generates a trimmed Solar asset set for an app, so it ships only the icons
 // and styles it actually uses.
 //
-// The full package bundles 8,718 SVGs (~6.5 MB) and Flutter's tree-shaker
-// cannot drop any of them, because SolarIcon resolves asset paths at runtime.
-// Until now the only remedy was to fork the package and delete folders by
-// hand, which meant giving up versioned dependency management.
+// The full package bundles every icon in all six styles (several MB), and
+// Flutter's tree-shaker cannot drop any of them, because SolarIcon resolves
+// asset paths at runtime.
 //
 //   dart run solar_iconkit:subset --styles linear,bold
 //
@@ -23,10 +22,22 @@ const _styleFolders = <String, String>{
   'bold-duotone': 'bold_duotone',
 };
 
+const _valueOptions = {'--styles', '--scan', '--out'};
+const _flags = {'--all', '-h', '--help'};
+
 void main(List<String> args) async {
   if (args.contains('-h') || args.contains('--help')) {
     _usage();
     return;
+  }
+
+  // A typo such as `--style` would otherwise fall back to the defaults and
+  // quietly ship all six styles, so unknown arguments are an error.
+  final argError = _validateArgs(args);
+  if (argError != null) {
+    stderr.writeln(argError);
+    stderr.writeln('Run with --help for usage.');
+    exit(2);
   }
 
   final styles =
@@ -54,6 +65,7 @@ void main(List<String> args) async {
   }
 
   final catalog = _readCatalog(packageRoot);
+  final aliases = _readAliases(packageRoot);
   if (catalog.isEmpty) {
     stderr.writeln('Could not read the icon catalog from $packageRoot.');
     exit(2);
@@ -76,7 +88,8 @@ void main(List<String> args) async {
       );
       stderr.write(listing);
       stderr.writeln(
-        'An app that renders SolarIcons.all or SolarIcons.categories needs '
+        'An app that reads SolarIcons.all, SolarIcons.categories or '
+        'SolarIcons.legacyAliases needs '
         'the whole set. Re-run with --all to copy everything (still useful '
         'for dropping unused *styles*), or pass --scan pointing only at code '
         'with literal icon names.',
@@ -84,7 +97,7 @@ void main(List<String> args) async {
       exit(1);
     }
 
-    wanted = _scan(scanDirs, catalog);
+    wanted = _scan(scanDirs, catalog, aliases);
     if (wanted.isEmpty) {
       stderr.writeln('No icon usage found in ${scanDirs.join(', ')}.\n'
           'Looked for SolarIcons.<name> and SolarIcon(\'<name>\').\n'
@@ -93,6 +106,14 @@ void main(List<String> args) async {
     }
     stdout.writeln(
         'Found ${wanted.length} icons used in ${scanDirs.join(', ')}.');
+  }
+
+  // The output folder belongs to this tool: drop styles that were selected
+  // last time but not now, or they would keep shipping. Only known style
+  // folders are touched, never anything else the app keeps there.
+  for (final folder in _styleFolders.values.toSet().difference(folders)) {
+    final stale = Directory('$outDir/$folder');
+    if (stale.existsSync()) stale.deleteSync(recursive: true);
   }
 
   var copied = 0;
@@ -160,6 +181,22 @@ Map<String, String> _readCatalog(String packageRoot) {
   return out;
 }
 
+/// Reads `SolarIcons.legacyAliases` (retired name -> current name), so a raw
+/// string such as `SolarIcon('magnifer')` maps to the asset that ships.
+Map<String, String> _readAliases(String packageRoot) {
+  final file = File('$packageRoot/lib/src/solar_iconkit_data.g.dart');
+  if (!file.existsSync()) return const {};
+  final text = file.readAsStringSync();
+  final start = text.indexOf('legacyAliases = <String, String>{');
+  if (start < 0) return const {};
+  final end = text.indexOf('};', start);
+  final entry = RegExp(r"'([^']+)'\s*:\s*'([^']+)'");
+  return {
+    for (final m in entry.allMatches(text.substring(start, end)))
+      m.group(1)!: m.group(2)!,
+  };
+}
+
 /// Files that derive icon names at runtime. Scanning cannot see which icons
 /// these need, and quietly shipping a subset would leave blank squares in a
 /// released app — so the tool stops instead of guessing.
@@ -178,7 +215,11 @@ List<String> _dynamicUsage(List<String> dirs) {
 }
 
 /// Icon names referenced from the given directories.
-Set<String> _scan(List<String> dirs, Map<String, String> catalog) {
+Set<String> _scan(
+  List<String> dirs,
+  Map<String, String> catalog,
+  Map<String, String> aliases,
+) {
   final byIdentifier = RegExp(r'SolarIcons\.(\w+)');
   final byLiteral = RegExp(r"""SolarIcon\(\s*['"]([a-z0-9-]+)['"]""");
   final names = catalog.values.toSet();
@@ -195,7 +236,8 @@ Set<String> _scan(List<String> dirs, Map<String, String> catalog) {
         if (name != null) found.add(name);
       }
       for (final m in byLiteral.allMatches(text)) {
-        final name = m.group(1)!;
+        final literal = m.group(1)!;
+        final name = aliases[literal] ?? literal;
         if (names.contains(name)) found.add(name);
       }
     }
@@ -226,6 +268,31 @@ Future<String?> _locatePackage() async {
   return Directory(uri).existsSync() ? uri : null;
 }
 
+/// Returns an error message for the first argument the tool does not know,
+/// or for an option that is missing its value; null when all are valid.
+String? _validateArgs(List<String> args) {
+  for (var i = 0; i < args.length; i++) {
+    final a = args[i];
+    if (_flags.contains(a)) continue;
+    if (_valueOptions.contains(a)) {
+      if (i + 1 >= args.length || args[i + 1].startsWith('-')) {
+        return 'Option $a needs a value.';
+      }
+      i++; // skip the value
+      continue;
+    }
+    final eq = a.indexOf('=');
+    if (eq > 0 && _valueOptions.contains(a.substring(0, eq))) {
+      if (eq == a.length - 1) {
+        return 'Option ${a.substring(0, eq)} needs a value.';
+      }
+      continue;
+    }
+    return "Unknown argument '$a'.";
+  }
+  return null;
+}
+
 String? _option(List<String> args, String name) {
   final i = args.indexOf(name);
   if (i >= 0 && i + 1 < args.length) return args[i + 1];
@@ -248,5 +315,6 @@ Generate a trimmed Solar icon set containing only what your app uses.
   --out <dir>      Where to write the subset. Default: assets/solar
   --all            Include every icon, skipping the usage scan.
 
-Finds SolarIcons.<name> and SolarIcon('<name>') references.''');
+Finds SolarIcons.<name> and SolarIcon('<name>') references, including
+retired names. Style folders not selected are removed from the output.''');
 }
