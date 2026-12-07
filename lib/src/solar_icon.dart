@@ -8,6 +8,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'solar_icon_style.dart';
 import 'solar_icon_theme.dart';
 import 'solar_iconkit_data.g.dart';
+import 'solar_license.dart';
 
 const double _kDefaultIconSize = 24.0;
 const Color _kFallbackIconColor = Color(0xDD000000);
@@ -71,8 +72,10 @@ class SolarIcon extends StatelessWidget {
     this.alignment = Alignment.center,
     this.blendMode = BlendMode.srcIn,
     this.shadows,
-  }) : assert(opacity >= 0.0 && opacity <= 1.0,
-            'SolarIcon.opacity must be between 0.0 and 1.0');
+  }) : assert(
+         opacity >= 0.0 && opacity <= 1.0,
+         'SolarIcon.opacity must be between 0.0 and 1.0',
+       );
 
   /// The base icon name, for example `'home-2'`. Use [SolarIcons] constants
   /// for autocomplete-safe references.
@@ -208,6 +211,8 @@ class SolarIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Credit the CC BY 4.0 icons on the app's licenses page (once).
+    ensureSolarLicenseRegistered();
     // Debug-only: validate that [name] refers to a real Solar icon. The
     // assert is stripped in release builds so this has zero production cost.
     // A typo throws a clear FlutterError with a stack trace pointing to the
@@ -275,7 +280,10 @@ class SolarIcon extends StatelessWidget {
 
   /// Renders a solid-color copy of the icon for use as a shadow layer.
   Widget _shadowLayer(
-      SolarIconStyle style, double dimension, Color shadowColor) {
+    SolarIconStyle style,
+    double dimension,
+    Color shadowColor,
+  ) {
     return SizedBox.square(
       dimension: dimension,
       child: SvgPicture.asset(
@@ -301,15 +309,29 @@ class SolarIcon extends StatelessWidget {
       ..add(ColorProperty('color', color, defaultValue: null))
       ..add(DoubleProperty('opacity', opacity, defaultValue: 1.0))
       ..add(StringProperty('semanticLabel', semanticLabel, defaultValue: null))
-      ..add(FlagProperty('matchTextDirection',
+      ..add(
+        FlagProperty(
+          'matchTextDirection',
           value: matchTextDirection,
           ifTrue: 'matches text direction',
-          defaultValue: false))
+          defaultValue: false,
+        ),
+      )
       ..add(EnumProperty<BoxFit>('fit', fit, defaultValue: BoxFit.contain))
-      ..add(DiagnosticsProperty<AlignmentGeometry>('alignment', alignment,
-          defaultValue: Alignment.center))
-      ..add(EnumProperty<BlendMode>('blendMode', blendMode,
-          defaultValue: BlendMode.srcIn))
+      ..add(
+        DiagnosticsProperty<AlignmentGeometry>(
+          'alignment',
+          alignment,
+          defaultValue: Alignment.center,
+        ),
+      )
+      ..add(
+        EnumProperty<BlendMode>(
+          'blendMode',
+          blendMode,
+          defaultValue: BlendMode.srcIn,
+        ),
+      )
       ..add(IterableProperty<Shadow>('shadows', shadows, defaultValue: null));
   }
 }

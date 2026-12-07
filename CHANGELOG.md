@@ -54,8 +54,10 @@ working.
   under CC BY 4.0, which Iconify's metadata confirms. Commercial use is
   still allowed; the difference is that apps should credit the icons, for
   example "Icons: Solar by 480 Design, licensed under CC BY 4.0", on a
-  licenses or about screen. `LICENSE` now carries a Solar section, so
-  `showLicensePage()` shows it automatically. The package code stays MIT.
+  licenses or about screen. The package now adds the Solar notice to
+  Flutter's `LicenseRegistry` the first time a `SolarIcon` builds, so
+  `showLicensePage()` lists it automatically. `LICENSE` stays MIT and covers
+  the package code; `NOTICE` records the icon licence.
 
 ## [2.1.0] — 2026-11-16
 

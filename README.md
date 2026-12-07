@@ -1164,7 +1164,7 @@ When shipping an application that uses `solar_iconkit`, credit the icons somewhe
 
 > Icons: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Flutter's `showLicensePage()` collects every dependency's `LICENSE` file, and this package's `LICENSE` includes the Solar notice, so the licenses page covers it with no extra work.
+The package adds the Solar CC BY 4.0 notice to Flutter's license registry the first time a `SolarIcon` builds, so `showLicensePage()` lists it under `solar_iconkit` with no extra work.
 
 ---
 
