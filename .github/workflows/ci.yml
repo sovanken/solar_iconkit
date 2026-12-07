@@ -107,6 +107,13 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      # Every ```dart block in README.md must analyze against the package as
+      # a consumer sees it, so a renamed constant or a removed flutter_svg API
+      # cannot linger in the docs. Blocks opt out with an HTML comment; see
+      # the script header.
+      - name: Check README code snippets
+        run: dart run tool/check_readme_snippets.dart
+
       - name: Validate package
         run: flutter pub publish --dry-run
 
