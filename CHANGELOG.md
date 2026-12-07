@@ -4,6 +4,49 @@ All notable changes to this package are documented here. The format loosely
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the
 package uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] — 2026-12-07
+
+Upstream sync to `@iconify-json/solar` 1.2.18: **1,578 → 1,721 icons**.
+No API changes. 15 icons were renamed upstream; every old name keeps
+working.
+
+### Catalog
+
+- **143 new icons.** Mostly `-plus`, `-minus`, `-x` and `-check` variants
+  for existing families (`bell`, `book`, `database`, `folder`, `server`,
+  `star`, `ticket`, `user`, `globe`, …), new `-off` icons (`bot-off`,
+  `globe-off`, `server-off`, `volume-off`, `wrench-off`, …), animals
+  (`bird`, `dog`, `owl`, `rabbit`, `snail`, `squirrel`, `turtle`), sports
+  (`baseball`, `cricket`, `hockey`, `kayak`, `skiing`, `yoga-mat`, …), and
+  `rewind-20-seconds-*` / `rewind-30-seconds-*`.
+
+- **15 renames**, as Solar moves from `-add`/`-close`/`-cross`/`-remove` to
+  `-plus`/`-x`/`-minus`: `alarm-add` → `alarm-plus`, `calendar-add` →
+  `calendar-plus`, `calendar-close` → `calendar-x`, `chat-round-add` →
+  `chat-round-plus`, `clipboard-add` → `clipboard-plus`, `cloud-cross` →
+  `cloud-x`, `copy-add` → `copy-plus`, `copy-close` → `copy-x`, `file-add`
+  → `file-plus`, `gallery-add` → `gallery-plus`, `grid-2x2-add` →
+  `grid-2x2-plus`, `grid-2x2-close` → `grid-2x2-x`, `map-point-remove` →
+  `map-point-minus`, `rounded-magnifier-close` → `rounded-magnifier-x`,
+  `widget-add` → `widget-plus`. The old names remain as `@Deprecated`
+  constants and in `legacyAliases` (now 83 entries), and raw strings are
+  redirected, so existing code compiles and renders unchanged.
+
+- **15 icons changed appearance under the same name.** Upstream redrew the
+  `-off` family so the slash cuts through the base glyph, in all six
+  styles: `bookmark-off`, `cloud-off`, `eye-off`, `heart-off`,
+  `map-point-off`, `microphone-off`, `microphone-2-off`,
+  `microphone-3-off`, `microphone-large-off`, `shield-off`, `star-off`,
+  `webcam-off`, `wi-fi-off`. `shield-off` is now drawn on the segmented
+  shield. `gallery-off` and `lightbulb-off` changed in line-duotone only.
+  Pin `2.1.0` if you need the previous artwork.
+
+  Checked by rasterising all 99 assets whose bytes changed, old against
+  new, at 96 px: the 80 redraws above, and 19 that render identically.
+
+- Asset bundle is ~7.8 MB after the SVGO pass, up from ~7.1 MB
+  (10,326 SVGs total).
+
 ## [2.1.0] — 2026-11-16
 
 Upstream sync to `@iconify-json/solar` 1.2.16: **1,453 → 1,578 icons**.
