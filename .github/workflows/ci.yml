@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [main]
 
+# Least privilege: CI only reads the repo. Jobs that need more ask for it.
+permissions:
+  contents: read
+
 jobs:
   # Test against the minimum Flutter version declared in pubspec.yaml so we
   # catch accidental use of newer APIs that would break the stated minimum.
@@ -16,7 +20,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Set up Flutter 3.27.0
-        uses: subosito/flutter-action@v2
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           flutter-version: "3.27.0"
           channel: stable
@@ -40,7 +44,7 @@ jobs:
         run: flutter test --coverage
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@0fb7174895f61a3b6b78fc075e0cd60383518dac # v5.5.5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./coverage/lcov.info
@@ -65,7 +69,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Set up Flutter stable
-        uses: subosito/flutter-action@v2
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           channel: stable
           cache: true
@@ -99,7 +103,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Set up Flutter stable
-        uses: subosito/flutter-action@v2
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           channel: stable
           cache: true
