@@ -47,6 +47,16 @@ working.
 - Asset bundle is ~7.8 MB after the SVGO pass, up from ~7.1 MB
   (10,326 SVGs total).
 
+### Licensing
+
+- **Corrected the icon license from MIT to CC BY 4.0.** Earlier releases
+  described the Solar icons as MIT. The Solar set is published by 480 Design
+  under CC BY 4.0, which Iconify's metadata confirms. Commercial use is
+  still allowed; the difference is that apps should credit the icons, for
+  example "Icons: Solar by 480 Design, licensed under CC BY 4.0", on a
+  licenses or about screen. `LICENSE` now carries a Solar section, so
+  `showLicensePage()` shows it automatically. The package code stays MIT.
+
 ## [2.1.0] — 2026-11-16
 
 Upstream sync to `@iconify-json/solar` 1.2.16: **1,453 → 1,578 icons**.

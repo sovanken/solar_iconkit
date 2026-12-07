@@ -1,32 +1,27 @@
 solar_iconkit — Third-party notices
 ====================================
 
-This package bundles SVG assets from the Solar icon set by 480 Design,
-distributed under the MIT License. The original license text is reproduced
-below.
+Solar icon set
+--------------
 
-Solar icon set is © 480 Design.
-Source: https://www.figma.com/community/file/1166831539721848736
+This package bundles SVG assets from the Solar icon set.
 
---------------------------------------------------------------------------
-Solar icon set — MIT License
+  Title:    Solar Icon Set
+  Creator:  480 Design (Damir Tuarshe)
+  Source:   https://www.figma.com/community/file/1166831539721848736
+  License:  Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
 
-Copyright (c) 2023 480 Design
+Changes made: the SVGs were obtained through the Iconify collection
+(@iconify-json/solar, https://github.com/iconify/icon-sets), written as one
+file per icon and style under assets/icons/, and minified with SVGO. Some
+icons are reachable under additional names that Solar retired upstream. The
+drawings themselves are not altered.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+No endorsement by 480 Design is implied.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Package code
+------------
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The package code (everything outside assets/icons/) is licensed under the
+MIT License. See LICENSE.
