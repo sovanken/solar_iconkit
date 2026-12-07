@@ -12,7 +12,7 @@ working.
 
 ### Catalog
 
-- **158 new icons.** Mostly `-plus`, `-minus`, `-x` and `-check` variants
+- **143 new icons.** Mostly `-plus`, `-minus`, `-x` and `-check` variants
   for existing families (`bell`, `book`, `database`, `folder`, `server`,
   `star`, `ticket`, `user`, `globe`, …), new `-off` icons (`bot-off`,
   `globe-off`, `server-off`, `volume-off`, `wrench-off`, …), animals
