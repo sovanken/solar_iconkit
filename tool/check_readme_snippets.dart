@@ -23,7 +23,8 @@
 // Files are written to a throwaway package in .dart_tool/readme_snippets/
 // that path-depends on this one, analyzed with `dart analyze`, and deleted
 // unless --keep is given. The check fails on any analyzer error, and on any
-// `deprecated_member_use` so examples do not advertise retired names.
+// `deprecated_member_use` in README code so examples do not advertise
+// retired names.
 // Warnings and lints (unused variables, prefer_const, ...) are ignored.
 //
 // Opt-outs: an HTML comment on the line before the opening fence. It is
@@ -315,6 +316,11 @@ Future<int> _run(List<String> args) async {
     final src = lines != null && lineNo >= 1 && lineNo <= lines.length
         ? lines[lineNo - 1].source
         : null;
+    // A deprecation only matters on a line the README wrote. The shared
+    // imports and stubs this tool adds are not examples, and Flutter
+    // deprecating them (material.dart since 3.47) says nothing about the
+    // README.
+    if (deprecated && src == null) continue;
     final where = src != null ? 'README.md:$src' : '$_outDir/$file:$lineNo';
     failures.add('$where: $code: ${f.sublist(7).join('|')}');
   }
