@@ -221,6 +221,7 @@ One breaking change, and most apps need no edit at all.
 
 Only code that *reads* the field needs a change:
 
+<!-- snippet: skip -->
 ```dart
 // before
 SolarIconStyle s = icon.style;
@@ -253,6 +254,7 @@ The remaining 1,236 icons are visually unchanged.
 
 **Renamed constants.** Solar also corrected 56 misspelled names (`magnifer` → `magnifier`, `spedometer-*` → `speedometer-*`, `condicioner` → `conditioner`, and so on). Every old constant still exists and still renders the same glyph — it is marked `@Deprecated` and resolves to the new name, so the analyzer will point you at the replacement:
 
+<!-- snippet: deprecated-ok -->
 ```dart
 SolarIcon(SolarIcons.magnifer)   // still works, deprecation hint in the IDE
 SolarIcon(SolarIcons.magnifier)  // preferred
@@ -295,6 +297,7 @@ There is no `init()` call, no font loading, no asset path to remember, and no `f
 
 ### SolarIcon widget
 
+<!-- snippet: skip -->
 ```dart
 const SolarIcon(
   String name, {
@@ -346,6 +349,7 @@ Wrap subtrees in `IconTheme` to theme every `SolarIcon` inside them at once — 
 
 ### SolarIconStyle enum
 
+<!-- snippet: skip -->
 ```dart
 enum SolarIconStyle {
   linear,       // Folder: 'linear'
@@ -397,6 +401,7 @@ Resolution order for a `SolarIcon`: the widget's own `style:`, then the nearest 
 
 Generated file: `lib/src/solar_iconkit_data.g.dart`. Exposes every base icon name as a `static const String` on the `SolarIcons` class, plus an `all` list of every name sorted alphabetically and a `legacyAliases` map of retired names.
 
+<!-- snippet: skip -->
 ```dart
 class SolarIcons {
   static const String home = 'home';
@@ -421,6 +426,7 @@ class SolarIcons {
 Retired names also survive as `@Deprecated` constants whose value is the
 replacement, so old code keeps compiling and rendering the same glyph:
 
+<!-- snippet: deprecated-ok -->
 ```dart
 SolarIcons.magnifer   // == 'magnifier', flagged by the analyzer
 SolarIcon('magnifer') // raw strings are redirected via legacyAliases
