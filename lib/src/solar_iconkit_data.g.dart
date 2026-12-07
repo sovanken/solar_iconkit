@@ -63,20 +63,26 @@ class SolarIcons {
   /// Solar icon `airbuds-right`.
   static const String airbudsRight = 'airbuds-right';
 
+  /// Solar icon `airbuds-x`.
+  static const String airbudsX = 'airbuds-x';
+
   /// Solar icon `airplane`.
   static const String airplane = 'airplane';
 
   /// Solar icon `alarm`.
   static const String alarm = 'alarm';
 
-  /// Solar icon `alarm-add`.
-  static const String alarmAdd = 'alarm-add';
+  /// Solar icon `alarm-minus`.
+  static const String alarmMinus = 'alarm-minus';
 
   /// Solar icon `alarm-pause`.
   static const String alarmPause = 'alarm-pause';
 
   /// Solar icon `alarm-play`.
   static const String alarmPlay = 'alarm-play';
+
+  /// Solar icon `alarm-plus`.
+  static const String alarmPlus = 'alarm-plus';
 
   /// Solar icon `alarm-remove`.
   static const String alarmRemove = 'alarm-remove';
@@ -153,11 +159,17 @@ class SolarIcons {
   /// Solar icon `archive-minimalistic-close`.
   static const String archiveMinimalisticClose = 'archive-minimalistic-close';
 
+  /// Solar icon `archive-minimalistic-x`.
+  static const String archiveMinimalisticX = 'archive-minimalistic-x';
+
   /// Solar icon `archive-up`.
   static const String archiveUp = 'archive-up';
 
   /// Solar icon `archive-up-minimalistic`.
   static const String archiveUpMinimalistic = 'archive-up-minimalistic';
+
+  /// Solar icon `archive-x`.
+  static const String archiveX = 'archive-x';
 
   /// Solar icon `armchair`.
   static const String armchair = 'armchair';
@@ -279,6 +291,9 @@ class SolarIcons {
   /// Solar icon `bag-smile`.
   static const String bagSmile = 'bag-smile';
 
+  /// Solar icon `bag-x`.
+  static const String bagX = 'bag-x';
+
   /// Solar icon `balloon`.
   static const String balloon = 'balloon';
 
@@ -294,6 +309,12 @@ class SolarIcons {
   /// Solar icon `banknote-2`.
   static const String banknote2 = 'banknote-2';
 
+  /// Solar icon `banknote-check`.
+  static const String banknoteCheck = 'banknote-check';
+
+  /// Solar icon `banknote-x`.
+  static const String banknoteX = 'banknote-x';
+
   /// Solar icon `bar-chair`.
   static const String barChair = 'bar-chair';
 
@@ -302,6 +323,9 @@ class SolarIcons {
 
   /// Solar icon `barcode-scan`.
   static const String barcodeScan = 'barcode-scan';
+
+  /// Solar icon `baseball`.
+  static const String baseball = 'baseball';
 
   /// Solar icon `basketball`.
   static const String basketball = 'basketball';
@@ -351,14 +375,29 @@ class SolarIcons {
   /// Solar icon `bell`.
   static const String bell = 'bell';
 
+  /// Solar icon `bell-check`.
+  static const String bellCheck = 'bell-check';
+
+  /// Solar icon `bell-minus`.
+  static const String bellMinus = 'bell-minus';
+
   /// Solar icon `bell-off`.
   static const String bellOff = 'bell-off';
+
+  /// Solar icon `bell-plus`.
+  static const String bellPlus = 'bell-plus';
 
   /// Solar icon `bell-ring`.
   static const String bellRing = 'bell-ring';
 
+  /// Solar icon `bell-x`.
+  static const String bellX = 'bell-x';
+
   /// Solar icon `benzene-ring`.
   static const String benzeneRing = 'benzene-ring';
+
+  /// Solar icon `biceps-flexed`.
+  static const String bicepsFlexed = 'biceps-flexed';
 
   /// Solar icon `bicycle`.
   static const String bicycle = 'bicycle';
@@ -384,8 +423,14 @@ class SolarIcons {
   /// Solar icon `bill-list`.
   static const String billList = 'bill-list';
 
+  /// Solar icon `bill-x`.
+  static const String billX = 'bill-x';
+
   /// Solar icon `binoculars`.
   static const String binoculars = 'binoculars';
+
+  /// Solar icon `bird`.
+  static const String bird = 'bird';
 
   /// Solar icon `bitcoin`.
   static const String bitcoin = 'bitcoin';
@@ -471,8 +516,26 @@ class SolarIcons {
   /// Solar icon `book-bookmark-minimalistic`.
   static const String bookBookmarkMinimalistic = 'book-bookmark-minimalistic';
 
+  /// Solar icon `book-check`.
+  static const String bookCheck = 'book-check';
+
+  /// Solar icon `book-lock`.
+  static const String bookLock = 'book-lock';
+
   /// Solar icon `book-minimalistic`.
   static const String bookMinimalistic = 'book-minimalistic';
+
+  /// Solar icon `book-minus`.
+  static const String bookMinus = 'book-minus';
+
+  /// Solar icon `book-plus`.
+  static const String bookPlus = 'book-plus';
+
+  /// Solar icon `book-search`.
+  static const String bookSearch = 'book-search';
+
+  /// Solar icon `book-x`.
+  static const String bookX = 'book-x';
 
   /// Solar icon `bookmark`.
   static const String bookmark = 'bookmark';
@@ -511,8 +574,20 @@ class SolarIcons {
   /// Solar icon `bot`.
   static const String bot = 'bot';
 
+  /// Solar icon `bot-off`.
+  static const String botOff = 'bot-off';
+
+  /// Solar icon `bot-plus`.
+  static const String botPlus = 'bot-plus';
+
+  /// Solar icon `bot-x`.
+  static const String botX = 'bot-x';
+
   /// Solar icon `bottle`.
   static const String bottle = 'bottle';
+
+  /// Solar icon `bow-arrow`.
+  static const String bowArrow = 'bow-arrow';
 
   /// Solar icon `bowling`.
   static const String bowling = 'bowling';
@@ -522,6 +597,9 @@ class SolarIcons {
 
   /// Solar icon `box-minimalistic`.
   static const String boxMinimalistic = 'box-minimalistic';
+
+  /// Solar icon `boxing-glove`.
+  static const String boxingGlove = 'boxing-glove';
 
   /// Solar icon `braces`.
   static const String braces = 'braces';
@@ -550,6 +628,9 @@ class SolarIcons {
   /// Solar icon `bug-minimalistic`.
   static const String bugMinimalistic = 'bug-minimalistic';
 
+  /// Solar icon `bug-off`.
+  static const String bugOff = 'bug-off';
+
   /// Solar icon `buildings`.
   static const String buildings = 'buildings';
 
@@ -565,6 +646,9 @@ class SolarIcons {
   /// Solar icon `bus`.
   static const String bus = 'bus';
 
+  /// Solar icon `butterfly`.
+  static const String butterfly = 'butterfly';
+
   /// Solar icon `cake`.
   static const String cake = 'cake';
 
@@ -577,14 +661,8 @@ class SolarIcons {
   /// Solar icon `calendar`.
   static const String calendar = 'calendar';
 
-  /// Solar icon `calendar-add`.
-  static const String calendarAdd = 'calendar-add';
-
   /// Solar icon `calendar-check`.
   static const String calendarCheck = 'calendar-check';
-
-  /// Solar icon `calendar-close`.
-  static const String calendarClose = 'calendar-close';
 
   /// Solar icon `calendar-date`.
   static const String calendarDate = 'calendar-date';
@@ -595,11 +673,17 @@ class SolarIcons {
   /// Solar icon `calendar-minimalistic`.
   static const String calendarMinimalistic = 'calendar-minimalistic';
 
+  /// Solar icon `calendar-plus`.
+  static const String calendarPlus = 'calendar-plus';
+
   /// Solar icon `calendar-range`.
   static const String calendarRange = 'calendar-range';
 
   /// Solar icon `calendar-search`.
   static const String calendarSearch = 'calendar-search';
+
+  /// Solar icon `calendar-x`.
+  static const String calendarX = 'calendar-x';
 
   /// Solar icon `call-cancel`.
   static const String callCancel = 'call-cancel';
@@ -636,6 +720,9 @@ class SolarIcons {
 
   /// Solar icon `camera-off`.
   static const String cameraOff = 'camera-off';
+
+  /// Solar icon `camera-plus`.
+  static const String cameraPlus = 'camera-plus';
 
   /// Solar icon `camera-rotate`.
   static const String cameraRotate = 'camera-rotate';
@@ -709,6 +796,9 @@ class SolarIcons {
   /// Solar icon `cart-plus`.
   static const String cartPlus = 'cart-plus';
 
+  /// Solar icon `cart-x`.
+  static const String cartX = 'cart-x';
+
   /// Solar icon `case`.
   static const String caseIcon = 'case';
 
@@ -769,9 +859,6 @@ class SolarIcons {
   /// Solar icon `chat-round`.
   static const String chatRound = 'chat-round';
 
-  /// Solar icon `chat-round-add`.
-  static const String chatRoundAdd = 'chat-round-add';
-
   /// Solar icon `chat-round-call`.
   static const String chatRoundCall = 'chat-round-call';
 
@@ -799,6 +886,9 @@ class SolarIcons {
   /// Solar icon `chat-round-off`.
   static const String chatRoundOff = 'chat-round-off';
 
+  /// Solar icon `chat-round-plus`.
+  static const String chatRoundPlus = 'chat-round-plus';
+
   /// Solar icon `chat-round-question-mark`.
   static const String chatRoundQuestionMark = 'chat-round-question-mark';
 
@@ -816,6 +906,9 @@ class SolarIcons {
 
   /// Solar icon `chat-round-warning`.
   static const String chatRoundWarning = 'chat-round-warning';
+
+  /// Solar icon `chat-round-x`.
+  static const String chatRoundX = 'chat-round-x';
 
   /// Solar icon `chat-square`.
   static const String chatSquare = 'chat-square';
@@ -853,6 +946,9 @@ class SolarIcons {
   /// Solar icon `chat-square-off`.
   static const String chatSquareOff = 'chat-square-off';
 
+  /// Solar icon `chat-square-plus`.
+  static const String chatSquarePlus = 'chat-square-plus';
+
   /// Solar icon `chat-square-question-mark`.
   static const String chatSquareQuestionMark = 'chat-square-question-mark';
 
@@ -867,6 +963,9 @@ class SolarIcons {
 
   /// Solar icon `chat-square-warning`.
   static const String chatSquareWarning = 'chat-square-warning';
+
+  /// Solar icon `chat-square-x`.
+  static const String chatSquareX = 'chat-square-x';
 
   /// Solar icon `check`.
   static const String check = 'check';
@@ -968,9 +1067,6 @@ class SolarIcons {
   /// Solar icon `clipboard`.
   static const String clipboard = 'clipboard';
 
-  /// Solar icon `clipboard-add`.
-  static const String clipboardAdd = 'clipboard-add';
-
   /// Solar icon `clipboard-check`.
   static const String clipboardCheck = 'clipboard-check';
 
@@ -992,6 +1088,12 @@ class SolarIcons {
   /// Solar icon `clipboard-paste`.
   static const String clipboardPaste = 'clipboard-paste';
 
+  /// Solar icon `clipboard-pen`.
+  static const String clipboardPen = 'clipboard-pen';
+
+  /// Solar icon `clipboard-plus`.
+  static const String clipboardPlus = 'clipboard-plus';
+
   /// Solar icon `clipboard-remove`.
   static const String clipboardRemove = 'clipboard-remove';
 
@@ -1000,6 +1102,9 @@ class SolarIcons {
 
   /// Solar icon `clipboard-type`.
   static const String clipboardType = 'clipboard-type';
+
+  /// Solar icon `clipboard-x`.
+  static const String clipboardX = 'clipboard-x';
 
   /// Solar icon `clock-circle`.
   static const String clockCircle = 'clock-circle';
@@ -1034,8 +1139,8 @@ class SolarIcons {
   /// Solar icon `cloud-check`.
   static const String cloudCheck = 'cloud-check';
 
-  /// Solar icon `cloud-cross`.
-  static const String cloudCross = 'cloud-cross';
+  /// Solar icon `cloud-cog`.
+  static const String cloudCog = 'cloud-cog';
 
   /// Solar icon `cloud-download`.
   static const String cloudDownload = 'cloud-download';
@@ -1070,6 +1175,9 @@ class SolarIcons {
   /// Solar icon `cloud-sun-2`.
   static const String cloudSun2 = 'cloud-sun-2';
 
+  /// Solar icon `cloud-sync`.
+  static const String cloudSync = 'cloud-sync';
+
   /// Solar icon `cloud-upload`.
   static const String cloudUpload = 'cloud-upload';
 
@@ -1078,6 +1186,9 @@ class SolarIcons {
 
   /// Solar icon `cloud-waterdrops`.
   static const String cloudWaterdrops = 'cloud-waterdrops';
+
+  /// Solar icon `cloud-x`.
+  static const String cloudX = 'cloud-x';
 
   /// Solar icon `clouds`.
   static const String clouds = 'clouds';
@@ -1160,17 +1271,17 @@ class SolarIcons {
   /// Solar icon `copy`.
   static const String copy = 'copy';
 
-  /// Solar icon `copy-add`.
-  static const String copyAdd = 'copy-add';
-
   /// Solar icon `copy-check`.
   static const String copyCheck = 'copy-check';
 
-  /// Solar icon `copy-close`.
-  static const String copyClose = 'copy-close';
-
   /// Solar icon `copy-minus`.
   static const String copyMinus = 'copy-minus';
+
+  /// Solar icon `copy-plus`.
+  static const String copyPlus = 'copy-plus';
+
+  /// Solar icon `copy-x`.
+  static const String copyX = 'copy-x';
 
   /// Solar icon `copyright`.
   static const String copyright = 'copyright';
@@ -1195,6 +1306,9 @@ class SolarIcons {
 
   /// Solar icon `creative-commons`.
   static const String creativeCommons = 'creative-commons';
+
+  /// Solar icon `cricket`.
+  static const String cricket = 'cricket';
 
   /// Solar icon `crop`.
   static const String crop = 'crop';
@@ -1256,6 +1370,21 @@ class SolarIcons {
   /// Solar icon `database`.
   static const String database = 'database';
 
+  /// Solar icon `database-check`.
+  static const String databaseCheck = 'database-check';
+
+  /// Solar icon `database-minus`.
+  static const String databaseMinus = 'database-minus';
+
+  /// Solar icon `database-plus`.
+  static const String databasePlus = 'database-plus';
+
+  /// Solar icon `database-search`.
+  static const String databaseSearch = 'database-search';
+
+  /// Solar icon `database-x`.
+  static const String databaseX = 'database-x';
+
   /// Solar icon `delivery`.
   static const String delivery = 'delivery';
 
@@ -1276,6 +1405,12 @@ class SolarIcons {
 
   /// Solar icon `diamond`.
   static const String diamond = 'diamond';
+
+  /// Solar icon `diamond-minus`.
+  static const String diamondMinus = 'diamond-minus';
+
+  /// Solar icon `diamond-plus`.
+  static const String diamondPlus = 'diamond-plus';
 
   /// Solar icon `dice`.
   static const String dice = 'dice';
@@ -1324,6 +1459,9 @@ class SolarIcons {
 
   /// Solar icon `documents-minimalistic`.
   static const String documentsMinimalistic = 'documents-minimalistic';
+
+  /// Solar icon `dog`.
+  static const String dog = 'dog';
 
   /// Solar icon `dollar`.
   static const String dollar = 'dollar';
@@ -1481,6 +1619,9 @@ class SolarIcons {
   /// Solar icon `factory`.
   static const String factoryIcon = 'factory';
 
+  /// Solar icon `feather`.
+  static const String feather = 'feather';
+
   /// Solar icon `feed`.
   static const String feed = 'feed';
 
@@ -1492,9 +1633,6 @@ class SolarIcons {
 
   /// Solar icon `file`.
   static const String file = 'file';
-
-  /// Solar icon `file-add`.
-  static const String fileAdd = 'file-add';
 
   /// Solar icon `file-audio`.
   static const String fileAudio = 'file-audio';
@@ -1513,6 +1651,9 @@ class SolarIcons {
 
   /// Solar icon `file-check`.
   static const String fileCheck = 'file-check';
+
+  /// Solar icon `file-clock`.
+  static const String fileClock = 'file-clock';
 
   /// Solar icon `file-cloud`.
   static const String fileCloud = 'file-cloud';
@@ -1552,6 +1693,9 @@ class SolarIcons {
 
   /// Solar icon `file-play`.
   static const String filePlay = 'file-play';
+
+  /// Solar icon `file-plus`.
+  static const String filePlus = 'file-plus';
 
   /// Solar icon `file-question-mark`.
   static const String fileQuestionMark = 'file-question-mark';
@@ -1601,6 +1745,9 @@ class SolarIcons {
   /// Solar icon `file-warning`.
   static const String fileWarning = 'file-warning';
 
+  /// Solar icon `file-x`.
+  static const String fileX = 'file-x';
+
   /// Solar icon `file-zip`.
   static const String fileZip = 'file-zip';
 
@@ -1609,6 +1756,9 @@ class SolarIcons {
 
   /// Solar icon `filter-close`.
   static const String filterClose = 'filter-close';
+
+  /// Solar icon `filter-x`.
+  static const String filterX = 'filter-x';
 
   /// Solar icon `filters`.
   static const String filters = 'filters';
@@ -1628,11 +1778,17 @@ class SolarIcons {
   /// Solar icon `fish`.
   static const String fish = 'fish';
 
+  /// Solar icon `fishing-rod`.
+  static const String fishingRod = 'fishing-rod';
+
   /// Solar icon `flag`.
   static const String flag = 'flag';
 
   /// Solar icon `flag-2`.
   static const String flag2 = 'flag-2';
+
+  /// Solar icon `flag-checkered`.
+  static const String flagCheckered = 'flag-checkered';
 
   /// Solar icon `flag-off`.
   static const String flagOff = 'flag-off';
@@ -1645,6 +1801,9 @@ class SolarIcons {
 
   /// Solar icon `flashlight`.
   static const String flashlight = 'flashlight';
+
+  /// Solar icon `flashlight-off`.
+  static const String flashlightOff = 'flashlight-off';
 
   /// Solar icon `flashlight-on`.
   static const String flashlightOn = 'flashlight-on';
@@ -1721,6 +1880,9 @@ class SolarIcons {
   /// Solar icon `folder-lock`.
   static const String folderLock = 'folder-lock';
 
+  /// Solar icon `folder-minus`.
+  static const String folderMinus = 'folder-minus';
+
   /// Solar icon `folder-open`.
   static const String folderOpen = 'folder-open';
 
@@ -1732,6 +1894,9 @@ class SolarIcons {
 
   /// Solar icon `folder-pen`.
   static const String folderPen = 'folder-pen';
+
+  /// Solar icon `folder-plus`.
+  static const String folderPlus = 'folder-plus';
 
   /// Solar icon `folder-search`.
   static const String folderSearch = 'folder-search';
@@ -1754,6 +1919,9 @@ class SolarIcons {
   /// Solar icon `folder-with-files`.
   static const String folderWithFiles = 'folder-with-files';
 
+  /// Solar icon `folder-x`.
+  static const String folderX = 'folder-x';
+
   /// Solar icon `folder-zip`.
   static const String folderZip = 'folder-zip';
 
@@ -1762,6 +1930,9 @@ class SolarIcons {
 
   /// Solar icon `football`.
   static const String football = 'football';
+
+  /// Solar icon `footprints`.
+  static const String footprints = 'footprints';
 
   /// Solar icon `forbidden`.
   static const String forbidden = 'forbidden';
@@ -1805,9 +1976,6 @@ class SolarIcons {
   /// Solar icon `gallery`.
   static const String gallery = 'gallery';
 
-  /// Solar icon `gallery-add`.
-  static const String galleryAdd = 'gallery-add';
-
   /// Solar icon `gallery-check`.
   static const String galleryCheck = 'gallery-check';
 
@@ -1829,6 +1997,9 @@ class SolarIcons {
   /// Solar icon `gallery-off`.
   static const String galleryOff = 'gallery-off';
 
+  /// Solar icon `gallery-plus`.
+  static const String galleryPlus = 'gallery-plus';
+
   /// Solar icon `gallery-remove`.
   static const String galleryRemove = 'gallery-remove';
 
@@ -1840,6 +2011,9 @@ class SolarIcons {
 
   /// Solar icon `gallery-wide`.
   static const String galleryWide = 'gallery-wide';
+
+  /// Solar icon `gallery-x`.
+  static const String galleryX = 'gallery-x';
 
   /// Solar icon `gameboy`.
   static const String gameboy = 'gameboy';
@@ -1880,6 +2054,12 @@ class SolarIcons {
   /// Solar icon `git-branch`.
   static const String gitBranch = 'git-branch';
 
+  /// Solar icon `git-branch-minus`.
+  static const String gitBranchMinus = 'git-branch-minus';
+
+  /// Solar icon `git-branch-plus`.
+  static const String gitBranchPlus = 'git-branch-plus';
+
   /// Solar icon `git-commit`.
   static const String gitCommit = 'git-commit';
 
@@ -1906,6 +2086,18 @@ class SolarIcons {
 
   /// Solar icon `globe`.
   static const String globe = 'globe';
+
+  /// Solar icon `globe-check`.
+  static const String globeCheck = 'globe-check';
+
+  /// Solar icon `globe-lock`.
+  static const String globeLock = 'globe-lock';
+
+  /// Solar icon `globe-off`.
+  static const String globeOff = 'globe-off';
+
+  /// Solar icon `globe-x`.
+  static const String globeX = 'globe-x';
 
   /// Solar icon `golf`.
   static const String golf = 'golf';
@@ -1937,14 +2129,14 @@ class SolarIcons {
   /// Solar icon `grid-2x2`.
   static const String grid2x2 = 'grid-2x2';
 
-  /// Solar icon `grid-2x2-add`.
-  static const String grid2x2Add = 'grid-2x2-add';
-
   /// Solar icon `grid-2x2-check`.
   static const String grid2x2Check = 'grid-2x2-check';
 
-  /// Solar icon `grid-2x2-close`.
-  static const String grid2x2Close = 'grid-2x2-close';
+  /// Solar icon `grid-2x2-plus`.
+  static const String grid2x2Plus = 'grid-2x2-plus';
+
+  /// Solar icon `grid-2x2-x`.
+  static const String grid2x2X = 'grid-2x2-x';
 
   /// Solar icon `grid-3x2`.
   static const String grid3x2 = 'grid-3x2';
@@ -2030,6 +2222,9 @@ class SolarIcons {
   /// Solar icon `heart-lock`.
   static const String heartLock = 'heart-lock';
 
+  /// Solar icon `heart-minus`.
+  static const String heartMinus = 'heart-minus';
+
   /// Solar icon `heart-off`.
   static const String heartOff = 'heart-off';
 
@@ -2044,6 +2239,9 @@ class SolarIcons {
 
   /// Solar icon `heart-unlock`.
   static const String heartUnlock = 'heart-unlock';
+
+  /// Solar icon `heart-x`.
+  static const String heartX = 'heart-x';
 
   /// Solar icon `hearts`.
   static const String hearts = 'hearts';
@@ -2078,6 +2276,9 @@ class SolarIcons {
   /// Solar icon `history-3`.
   static const String history3 = 'history-3';
 
+  /// Solar icon `hockey`.
+  static const String hockey = 'hockey';
+
   /// Solar icon `home`.
   static const String home = 'home';
 
@@ -2095,6 +2296,9 @@ class SolarIcons {
 
   /// Solar icon `home-angle-2`.
   static const String homeAngle2 = 'home-angle-2';
+
+  /// Solar icon `home-plus`.
+  static const String homePlus = 'home-plus';
 
   /// Solar icon `home-smile`.
   static const String homeSmile = 'home-smile';
@@ -2177,6 +2381,9 @@ class SolarIcons {
   /// Solar icon `jar-of-pills-2`.
   static const String jarOfPills2 = 'jar-of-pills-2';
 
+  /// Solar icon `jump-rope`.
+  static const String jumpRope = 'jump-rope';
+
   /// Solar icon `justice-scale`.
   static const String justiceScale = 'justice-scale';
 
@@ -2185,6 +2392,12 @@ class SolarIcons {
 
   /// Solar icon `kanban-square`.
   static const String kanbanSquare = 'kanban-square';
+
+  /// Solar icon `kayak`.
+  static const String kayak = 'kayak';
+
+  /// Solar icon `kettlebell`.
+  static const String kettlebell = 'kettlebell';
 
   /// Solar icon `key`.
   static const String key = 'key';
@@ -2212,6 +2425,9 @@ class SolarIcons {
 
   /// Solar icon `keyboard`.
   static const String keyboard = 'keyboard';
+
+  /// Solar icon `keyboard-off`.
+  static const String keyboardOff = 'keyboard-off';
 
   /// Solar icon `kick-scooter`.
   static const String kickScooter = 'kick-scooter';
@@ -2251,6 +2467,12 @@ class SolarIcons {
 
   /// Solar icon `layers-minimalistic`.
   static const String layersMinimalistic = 'layers-minimalistic';
+
+  /// Solar icon `layers-minus`.
+  static const String layersMinus = 'layers-minus';
+
+  /// Solar icon `layers-plus`.
+  static const String layersPlus = 'layers-plus';
 
   /// Solar icon `layout-freeform`.
   static const String layoutFreeform = 'layout-freeform';
@@ -2397,6 +2619,9 @@ class SolarIcons {
   /// Solar icon `list-vertical`.
   static const String listVertical = 'list-vertical';
 
+  /// Solar icon `list-x`.
+  static const String listX = 'list-x';
+
   /// Solar icon `loader`.
   static const String loader = 'loader';
 
@@ -2473,6 +2698,9 @@ class SolarIcons {
   /// Solar icon `magnifier-slash`.
   static const String magnifierSlash = 'magnifier-slash';
 
+  /// Solar icon `magnifier-x`.
+  static const String magnifierX = 'magnifier-x';
+
   /// Solar icon `magnifier-zoom-in`.
   static const String magnifierZoomIn = 'magnifier-zoom-in';
 
@@ -2500,6 +2728,12 @@ class SolarIcons {
   /// Solar icon `map-arrow-up`.
   static const String mapArrowUp = 'map-arrow-up';
 
+  /// Solar icon `map-minus`.
+  static const String mapMinus = 'map-minus';
+
+  /// Solar icon `map-plus`.
+  static const String mapPlus = 'map-plus';
+
   /// Solar icon `map-point`.
   static const String mapPoint = 'map-point';
 
@@ -2512,11 +2746,14 @@ class SolarIcons {
   /// Solar icon `map-point-hospital`.
   static const String mapPointHospital = 'map-point-hospital';
 
+  /// Solar icon `map-point-minus`.
+  static const String mapPointMinus = 'map-point-minus';
+
   /// Solar icon `map-point-off`.
   static const String mapPointOff = 'map-point-off';
 
-  /// Solar icon `map-point-remove`.
-  static const String mapPointRemove = 'map-point-remove';
+  /// Solar icon `map-point-plus`.
+  static const String mapPointPlus = 'map-point-plus';
 
   /// Solar icon `map-point-rotate`.
   static const String mapPointRotate = 'map-point-rotate';
@@ -2585,6 +2822,9 @@ class SolarIcons {
   /// Solar icon `megaphone`.
   static const String megaphone = 'megaphone';
 
+  /// Solar icon `megaphone-off`.
+  static const String megaphoneOff = 'megaphone-off';
+
   /// Solar icon `men`.
   static const String men = 'men';
 
@@ -2651,6 +2891,9 @@ class SolarIcons {
   static const String minimalisticMagnifierSlash =
       'minimalistic-magnifier-slash';
 
+  /// Solar icon `minimalistic-magnifier-x`.
+  static const String minimalisticMagnifierX = 'minimalistic-magnifier-x';
+
   /// Solar icon `minimalistic-magnifier-zoom-in`.
   static const String minimalisticMagnifierZoomIn =
       'minimalistic-magnifier-zoom-in';
@@ -2708,11 +2951,20 @@ class SolarIcons {
   /// Solar icon `monitor-camera`.
   static const String monitorCamera = 'monitor-camera';
 
+  /// Solar icon `monitor-check`.
+  static const String monitorCheck = 'monitor-check';
+
+  /// Solar icon `monitor-cog`.
+  static const String monitorCog = 'monitor-cog';
+
   /// Solar icon `monitor-off`.
   static const String monitorOff = 'monitor-off';
 
   /// Solar icon `monitor-smartphone`.
   static const String monitorSmartphone = 'monitor-smartphone';
+
+  /// Solar icon `monitor-x`.
+  static const String monitorX = 'monitor-x';
 
   /// Solar icon `moon`.
   static const String moon = 'moon';
@@ -2737,6 +2989,9 @@ class SolarIcons {
 
   /// Solar icon `mouse-minimalistic`.
   static const String mouseMinimalistic = 'mouse-minimalistic';
+
+  /// Solar icon `mouse-off`.
+  static const String mouseOff = 'mouse-off';
 
   /// Solar icon `move`.
   static const String move = 'move';
@@ -2825,6 +3080,9 @@ class SolarIcons {
   /// Solar icon `notification-lines-remove`.
   static const String notificationLinesRemove = 'notification-lines-remove';
 
+  /// Solar icon `notification-lines-x`.
+  static const String notificationLinesX = 'notification-lines-x';
+
   /// Solar icon `notification-remove`.
   static const String notificationRemove = 'notification-remove';
 
@@ -2833,6 +3091,9 @@ class SolarIcons {
 
   /// Solar icon `notification-unread-lines`.
   static const String notificationUnreadLines = 'notification-unread-lines';
+
+  /// Solar icon `notification-x`.
+  static const String notificationX = 'notification-x';
 
   /// Solar icon `object-scan`.
   static const String objectScan = 'object-scan';
@@ -2851,6 +3112,9 @@ class SolarIcons {
 
   /// Solar icon `oven-mitts-minimalistic`.
   static const String ovenMittsMinimalistic = 'oven-mitts-minimalistic';
+
+  /// Solar icon `owl`.
+  static const String owl = 'owl';
 
   /// Solar icon `paint-brush`.
   static const String paintBrush = 'paint-brush';
@@ -2972,6 +3236,9 @@ class SolarIcons {
   /// Solar icon `paw`.
   static const String paw = 'paw';
 
+  /// Solar icon `paw-print`.
+  static const String pawPrint = 'paw-print';
+
   /// Solar icon `pen`.
   static const String pen = 'pen';
 
@@ -2983,6 +3250,9 @@ class SolarIcons {
 
   /// Solar icon `pen-new-square`.
   static const String penNewSquare = 'pen-new-square';
+
+  /// Solar icon `pen-off`.
+  static const String penOff = 'pen-off';
 
   /// Solar icon `pen-tool`.
   static const String penTool = 'pen-tool';
@@ -3040,6 +3310,12 @@ class SolarIcons {
 
   /// Solar icon `pin-list`.
   static const String pinList = 'pin-list';
+
+  /// Solar icon `pin-off`.
+  static const String pinOff = 'pin-off';
+
+  /// Solar icon `ping-pong`.
+  static const String pingPong = 'ping-pong';
 
   /// Solar icon `pip`.
   static const String pip = 'pip';
@@ -3143,8 +3419,14 @@ class SolarIcons {
   /// Solar icon `printer-2`.
   static const String printer2 = 'printer-2';
 
+  /// Solar icon `printer-check`.
+  static const String printerCheck = 'printer-check';
+
   /// Solar icon `printer-minimalistic`.
   static const String printerMinimalistic = 'printer-minimalistic';
+
+  /// Solar icon `printer-x`.
+  static const String printerX = 'printer-x';
 
   /// Solar icon `programming`.
   static const String programming = 'programming';
@@ -3194,6 +3476,9 @@ class SolarIcons {
   /// Solar icon `quote-square`.
   static const String quoteSquare = 'quote-square';
 
+  /// Solar icon `rabbit`.
+  static const String rabbit = 'rabbit';
+
   /// Solar icon `radar`.
   static const String radar = 'radar';
 
@@ -3208,6 +3493,9 @@ class SolarIcons {
 
   /// Solar icon `radio-minimalistic`.
   static const String radioMinimalistic = 'radio-minimalistic';
+
+  /// Solar icon `radio-off`.
+  static const String radioOff = 'radio-off';
 
   /// Solar icon `ranking`.
   static const String ranking = 'ranking';
@@ -3248,6 +3536,9 @@ class SolarIcons {
   /// Solar icon `refresh-circle`.
   static const String refreshCircle = 'refresh-circle';
 
+  /// Solar icon `refresh-off`.
+  static const String refreshOff = 'refresh-off';
+
   /// Solar icon `refresh-square`.
   static const String refreshSquare = 'refresh-square';
 
@@ -3273,6 +3564,9 @@ class SolarIcons {
   /// Solar icon `repeat`.
   static const String repeat = 'repeat';
 
+  /// Solar icon `repeat-off`.
+  static const String repeatOff = 'repeat-off';
+
   /// Solar icon `repeat-one`.
   static const String repeatOne = 'repeat-one';
 
@@ -3291,6 +3585,9 @@ class SolarIcons {
   /// Solar icon `restart-circle`.
   static const String restartCircle = 'restart-circle';
 
+  /// Solar icon `restart-off`.
+  static const String restartOff = 'restart-off';
+
   /// Solar icon `restart-square`.
   static const String restartSquare = 'restart-square';
 
@@ -3308,6 +3605,18 @@ class SolarIcons {
 
   /// Solar icon `rewind-15-seconds-forward`.
   static const String rewind15SecondsForward = 'rewind-15-seconds-forward';
+
+  /// Solar icon `rewind-20-seconds-back`.
+  static const String rewind20SecondsBack = 'rewind-20-seconds-back';
+
+  /// Solar icon `rewind-20-seconds-forward`.
+  static const String rewind20SecondsForward = 'rewind-20-seconds-forward';
+
+  /// Solar icon `rewind-30-seconds-back`.
+  static const String rewind30SecondsBack = 'rewind-30-seconds-back';
+
+  /// Solar icon `rewind-30-seconds-forward`.
+  static const String rewind30SecondsForward = 'rewind-30-seconds-forward';
 
   /// Solar icon `rewind-5-seconds-back`.
   static const String rewind5SecondsBack = 'rewind-5-seconds-back';
@@ -3423,11 +3732,11 @@ class SolarIcons {
   /// Solar icon `rounded-magnifier-check`.
   static const String roundedMagnifierCheck = 'rounded-magnifier-check';
 
-  /// Solar icon `rounded-magnifier-close`.
-  static const String roundedMagnifierClose = 'rounded-magnifier-close';
-
   /// Solar icon `rounded-magnifier-slash`.
   static const String roundedMagnifierSlash = 'rounded-magnifier-slash';
+
+  /// Solar icon `rounded-magnifier-x`.
+  static const String roundedMagnifierX = 'rounded-magnifier-x';
 
   /// Solar icon `rounded-magnifier-zoom-in`.
   static const String roundedMagnifierZoomIn = 'rounded-magnifier-zoom-in';
@@ -3437,6 +3746,9 @@ class SolarIcons {
 
   /// Solar icon `route`.
   static const String route = 'route';
+
+  /// Solar icon `route-off`.
+  static const String routeOff = 'route-off';
 
   /// Solar icon `routing`.
   static const String routing = 'routing';
@@ -3537,6 +3849,9 @@ class SolarIcons {
   /// Solar icon `screen-share`.
   static const String screenShare = 'screen-share';
 
+  /// Solar icon `screen-share-off`.
+  static const String screenShareOff = 'screen-share-off';
+
   /// Solar icon `screencast`.
   static const String screencast = 'screencast';
 
@@ -3567,11 +3882,23 @@ class SolarIcons {
   /// Solar icon `server-2`.
   static const String server2 = 'server-2';
 
+  /// Solar icon `server-check`.
+  static const String serverCheck = 'server-check';
+
+  /// Solar icon `server-cog`.
+  static const String serverCog = 'server-cog';
+
   /// Solar icon `server-minimalistic`.
   static const String serverMinimalistic = 'server-minimalistic';
 
+  /// Solar icon `server-off`.
+  static const String serverOff = 'server-off';
+
   /// Solar icon `server-path`.
   static const String serverPath = 'server-path';
+
+  /// Solar icon `server-plus`.
+  static const String serverPlus = 'server-plus';
 
   /// Solar icon `server-square`.
   static const String serverSquare = 'server-square';
@@ -3581,6 +3908,9 @@ class SolarIcons {
 
   /// Solar icon `server-square-update`.
   static const String serverSquareUpdate = 'server-square-update';
+
+  /// Solar icon `server-x`.
+  static const String serverX = 'server-x';
 
   /// Solar icon `settings`.
   static const String settings = 'settings';
@@ -3609,6 +3939,9 @@ class SolarIcons {
   /// Solar icon `shield-check`.
   static const String shieldCheck = 'shield-check';
 
+  /// Solar icon `shield-cog`.
+  static const String shieldCog = 'shield-cog';
+
   /// Solar icon `shield-cross`.
   static const String shieldCross = 'shield-cross';
 
@@ -3617,6 +3950,9 @@ class SolarIcons {
 
   /// Solar icon `shield-keyhole-minimalistic`.
   static const String shieldKeyholeMinimalistic = 'shield-keyhole-minimalistic';
+
+  /// Solar icon `shield-lock`.
+  static const String shieldLock = 'shield-lock';
 
   /// Solar icon `shield-minimalistic`.
   static const String shieldMinimalistic = 'shield-minimalistic';
@@ -3644,6 +3980,9 @@ class SolarIcons {
 
   /// Solar icon `shield-warning`.
   static const String shieldWarning = 'shield-warning';
+
+  /// Solar icon `shield-x`.
+  static const String shieldX = 'shield-x';
 
   /// Solar icon `ship`.
   static const String ship = 'ship';
@@ -3710,6 +4049,9 @@ class SolarIcons {
 
   /// Solar icon `skateboarding-round`.
   static const String skateboardingRound = 'skateboarding-round';
+
+  /// Solar icon `skiing`.
+  static const String skiing = 'skiing';
 
   /// Solar icon `skip-next`.
   static const String skipNext = 'skip-next';
@@ -3804,6 +4146,9 @@ class SolarIcons {
   /// Solar icon `smile-square`.
   static const String smileSquare = 'smile-square';
 
+  /// Solar icon `snail`.
+  static const String snail = 'snail';
+
   /// Solar icon `snowflake`.
   static const String snowflake = 'snowflake';
 
@@ -3869,6 +4214,12 @@ class SolarIcons {
 
   /// Solar icon `speedometer-middle`.
   static const String speedometerMiddle = 'speedometer-middle';
+
+  /// Solar icon `sport-field`.
+  static const String sportField = 'sport-field';
+
+  /// Solar icon `sport-shoe`.
+  static const String sportShoe = 'sport-shoe';
 
   /// Solar icon `sprout`.
   static const String sprout = 'sprout';
@@ -3967,6 +4318,9 @@ class SolarIcons {
   /// Solar icon `square-transfer-vertical`.
   static const String squareTransferVertical = 'square-transfer-vertical';
 
+  /// Solar icon `squirrel`.
+  static const String squirrel = 'squirrel';
+
   /// Solar icon `ssd-round`.
   static const String ssdRound = 'ssd-round';
 
@@ -3981,6 +4335,9 @@ class SolarIcons {
 
   /// Solar icon `star-angle`.
   static const String starAngle = 'star-angle';
+
+  /// Solar icon `star-check`.
+  static const String starCheck = 'star-check';
 
   /// Solar icon `star-circle`.
   static const String starCircle = 'star-circle';
@@ -4000,8 +4357,14 @@ class SolarIcons {
   /// Solar icon `star-half`.
   static const String starHalf = 'star-half';
 
+  /// Solar icon `star-minus`.
+  static const String starMinus = 'star-minus';
+
   /// Solar icon `star-off`.
   static const String starOff = 'star-off';
+
+  /// Solar icon `star-plus`.
+  static const String starPlus = 'star-plus';
 
   /// Solar icon `star-rainbow`.
   static const String starRainbow = 'star-rainbow';
@@ -4014,6 +4377,9 @@ class SolarIcons {
 
   /// Solar icon `star-shine`.
   static const String starShine = 'star-shine';
+
+  /// Solar icon `star-x`.
+  static const String starX = 'star-x';
 
   /// Solar icon `stars`.
   static const String stars = 'stars';
@@ -4138,6 +4504,9 @@ class SolarIcons {
   /// Solar icon `swimming`.
   static const String swimming = 'swimming';
 
+  /// Solar icon `swimming-pool`.
+  static const String swimmingPool = 'swimming-pool';
+
   /// Solar icon `syringe`.
   static const String syringe = 'syringe';
 
@@ -4174,8 +4543,14 @@ class SolarIcons {
   /// Solar icon `tag-horizontal`.
   static const String tagHorizontal = 'tag-horizontal';
 
+  /// Solar icon `tag-plus`.
+  static const String tagPlus = 'tag-plus';
+
   /// Solar icon `tag-price`.
   static const String tagPrice = 'tag-price';
+
+  /// Solar icon `tag-x`.
+  static const String tagX = 'tag-x';
 
   /// Solar icon `target`.
   static const String target = 'target';
@@ -4194,6 +4569,9 @@ class SolarIcons {
 
   /// Solar icon `tennis-2`.
   static const String tennis2 = 'tennis-2';
+
+  /// Solar icon `tennis-racket`.
+  static const String tennisRacket = 'tennis-racket';
 
   /// Solar icon `test-tube`.
   static const String testTube = 'test-tube';
@@ -4279,11 +4657,23 @@ class SolarIcons {
   /// Solar icon `ticket`.
   static const String ticket = 'ticket';
 
+  /// Solar icon `ticket-check`.
+  static const String ticketCheck = 'ticket-check';
+
+  /// Solar icon `ticket-minus`.
+  static const String ticketMinus = 'ticket-minus';
+
+  /// Solar icon `ticket-plus`.
+  static const String ticketPlus = 'ticket-plus';
+
   /// Solar icon `ticket-sale`.
   static const String ticketSale = 'ticket-sale';
 
   /// Solar icon `ticket-star`.
   static const String ticketStar = 'ticket-star';
+
+  /// Solar icon `ticket-x`.
+  static const String ticketX = 'ticket-x';
 
   /// Solar icon `to-pip`.
   static const String toPip = 'to-pip';
@@ -4390,6 +4780,9 @@ class SolarIcons {
   /// Solar icon `turntable-music-note`.
   static const String turntableMusicNote = 'turntable-music-note';
 
+  /// Solar icon `turtle`.
+  static const String turtle = 'turtle';
+
   /// Solar icon `tv`.
   static const String tv = 'tv';
 
@@ -4404,6 +4797,9 @@ class SolarIcons {
 
   /// Solar icon `umbrella`.
   static const String umbrella = 'umbrella';
+
+  /// Solar icon `umbrella-off`.
+  static const String umbrellaOff = 'umbrella-off';
 
   /// Solar icon `undo-left`.
   static const String undoLeft = 'undo-left';
@@ -4486,6 +4882,9 @@ class SolarIcons {
   /// Solar icon `user-circle`.
   static const String userCircle = 'user-circle';
 
+  /// Solar icon `user-cog`.
+  static const String userCog = 'user-cog';
+
   /// Solar icon `user-cross`.
   static const String userCross = 'user-cross';
 
@@ -4507,11 +4906,17 @@ class SolarIcons {
   /// Solar icon `user-id`.
   static const String userId = 'user-id';
 
+  /// Solar icon `user-lock`.
+  static const String userLock = 'user-lock';
+
   /// Solar icon `user-minus`.
   static const String userMinus = 'user-minus';
 
   /// Solar icon `user-minus-rounded`.
   static const String userMinusRounded = 'user-minus-rounded';
+
+  /// Solar icon `user-pen`.
+  static const String userPen = 'user-pen';
 
   /// Solar icon `user-plus`.
   static const String userPlus = 'user-plus';
@@ -4522,11 +4927,17 @@ class SolarIcons {
   /// Solar icon `user-rounded`.
   static const String userRounded = 'user-rounded';
 
+  /// Solar icon `user-search`.
+  static const String userSearch = 'user-search';
+
   /// Solar icon `user-speak`.
   static const String userSpeak = 'user-speak';
 
   /// Solar icon `user-speak-rounded`.
   static const String userSpeakRounded = 'user-speak-rounded';
+
+  /// Solar icon `user-x`.
+  static const String userX = 'user-x';
 
   /// Solar icon `users-group-rounded`.
   static const String usersGroupRounded = 'users-group-rounded';
@@ -4579,6 +4990,9 @@ class SolarIcons {
   /// Solar icon `videocamera-off`.
   static const String videocameraOff = 'videocamera-off';
 
+  /// Solar icon `videocamera-plus`.
+  static const String videocameraPlus = 'videocamera-plus';
+
   /// Solar icon `videocamera-record`.
   static const String videocameraRecord = 'videocamera-record';
 
@@ -4608,6 +5022,9 @@ class SolarIcons {
 
   /// Solar icon `volume-loud`.
   static const String volumeLoud = 'volume-loud';
+
+  /// Solar icon `volume-off`.
+  static const String volumeOff = 'volume-off';
 
   /// Solar icon `volume-small`.
   static const String volumeSmall = 'volume-small';
@@ -4680,6 +5097,9 @@ class SolarIcons {
   /// Solar icon `whisk`.
   static const String whisk = 'whisk';
 
+  /// Solar icon `whistle`.
+  static const String whistle = 'whistle';
+
   /// Solar icon `wi-fi`.
   static const String wiFi = 'wi-fi';
 
@@ -4710,6 +5130,9 @@ class SolarIcons {
   /// Solar icon `wi-fi-router-round`.
   static const String wiFiRouterRound = 'wi-fi-router-round';
 
+  /// Solar icon `wi-fi-x`.
+  static const String wiFiX = 'wi-fi-x';
+
   /// Solar icon `widget`.
   static const String widget = 'widget';
 
@@ -4728,8 +5151,8 @@ class SolarIcons {
   /// Solar icon `widget-6`.
   static const String widget6 = 'widget-6';
 
-  /// Solar icon `widget-add`.
-  static const String widgetAdd = 'widget-add';
+  /// Solar icon `widget-plus`.
+  static const String widgetPlus = 'widget-plus';
 
   /// Solar icon `win-rar`.
   static const String winRar = 'win-rar';
@@ -4758,11 +5181,17 @@ class SolarIcons {
   /// Solar icon `wrench`.
   static const String wrench = 'wrench';
 
+  /// Solar icon `wrench-off`.
+  static const String wrenchOff = 'wrench-off';
+
   /// Solar icon `xxx`.
   static const String xxx = 'xxx';
 
   /// Solar icon `yen`.
   static const String yen = 'yen';
+
+  /// Solar icon `yoga-mat`.
+  static const String yogaMat = 'yoga-mat';
 
   // ---- Retired names ----
   //
@@ -4779,6 +5208,11 @@ class SolarIcons {
   @Deprecated("'accumulator' was renamed to 'car-battery' upstream. "
       "Use SolarIcons.carBattery instead.")
   static const String accumulator = 'car-battery';
+
+  /// Solar icon `alarm-add`, renamed to `alarm-plus`.
+  @Deprecated("'alarm-add' was renamed to 'alarm-plus' upstream. "
+      "Use SolarIcons.alarmPlus instead.")
+  static const String alarmAdd = 'alarm-plus';
 
   /// Solar icon `align-horizonta-spacing`, renamed to `align-horizontal-spacing`.
   @Deprecated(
@@ -4808,6 +5242,16 @@ class SolarIcons {
       "Use SolarIcons.boneFracture instead.")
   static const String boneBroken = 'bone-fracture';
 
+  /// Solar icon `calendar-add`, renamed to `calendar-plus`.
+  @Deprecated("'calendar-add' was renamed to 'calendar-plus' upstream. "
+      "Use SolarIcons.calendarPlus instead.")
+  static const String calendarAdd = 'calendar-plus';
+
+  /// Solar icon `calendar-close`, renamed to `calendar-x`.
+  @Deprecated("'calendar-close' was renamed to 'calendar-x' upstream. "
+      "Use SolarIcons.calendarX instead.")
+  static const String calendarClose = 'calendar-x';
+
   /// Solar icon `card-recive`, renamed to `card-receive`.
   @Deprecated("'card-recive' was renamed to 'card-receive' upstream. "
       "Use SolarIcons.cardReceive instead.")
@@ -4823,10 +5267,25 @@ class SolarIcons {
       "Use SolarIcons.chatSquareLine instead.")
   static const String chatLine = 'chat-square-line';
 
+  /// Solar icon `chat-round-add`, renamed to `chat-round-plus`.
+  @Deprecated("'chat-round-add' was renamed to 'chat-round-plus' upstream. "
+      "Use SolarIcons.chatRoundPlus instead.")
+  static const String chatRoundAdd = 'chat-round-plus';
+
   /// Solar icon `chat-unread`, renamed to `chat-square-unread`.
   @Deprecated("'chat-unread' was renamed to 'chat-square-unread' upstream. "
       "Use SolarIcons.chatSquareUnread instead.")
   static const String chatUnread = 'chat-square-unread';
+
+  /// Solar icon `clipboard-add`, renamed to `clipboard-plus`.
+  @Deprecated("'clipboard-add' was renamed to 'clipboard-plus' upstream. "
+      "Use SolarIcons.clipboardPlus instead.")
+  static const String clipboardAdd = 'clipboard-plus';
+
+  /// Solar icon `cloud-cross`, renamed to `cloud-x`.
+  @Deprecated("'cloud-cross' was renamed to 'cloud-x' upstream. "
+      "Use SolarIcons.cloudX instead.")
+  static const String cloudCross = 'cloud-x';
 
   /// Solar icon `cloud-file`, renamed to `file-cloud`.
   @Deprecated("'cloud-file' was renamed to 'file-cloud' upstream. "
@@ -4853,10 +5312,25 @@ class SolarIcons {
       "Use SolarIcons.conditioner2 instead.")
   static const String condicioner2 = 'conditioner-2';
 
+  /// Solar icon `copy-add`, renamed to `copy-plus`.
+  @Deprecated("'copy-add' was renamed to 'copy-plus' upstream. "
+      "Use SolarIcons.copyPlus instead.")
+  static const String copyAdd = 'copy-plus';
+
+  /// Solar icon `copy-close`, renamed to `copy-x`.
+  @Deprecated("'copy-close' was renamed to 'copy-x' upstream. "
+      "Use SolarIcons.copyX instead.")
+  static const String copyClose = 'copy-x';
+
   /// Solar icon `figma-file`, renamed to `file-figma`.
   @Deprecated("'figma-file' was renamed to 'file-figma' upstream. "
       "Use SolarIcons.fileFigma instead.")
   static const String figmaFile = 'file-figma';
+
+  /// Solar icon `file-add`, renamed to `file-plus`.
+  @Deprecated("'file-add' was renamed to 'file-plus' upstream. "
+      "Use SolarIcons.filePlus instead.")
+  static const String fileAdd = 'file-plus';
 
   /// Solar icon `file-favourite`, renamed to `file-favorite`.
   @Deprecated("'file-favourite' was renamed to 'file-favorite' upstream. "
@@ -4875,6 +5349,11 @@ class SolarIcons {
       "Use SolarIcons.folderFavoriteStar instead.")
   static const String folderFavouriteStar = 'folder-favorite-star';
 
+  /// Solar icon `gallery-add`, renamed to `gallery-plus`.
+  @Deprecated("'gallery-add' was renamed to 'gallery-plus' upstream. "
+      "Use SolarIcons.galleryPlus instead.")
+  static const String galleryAdd = 'gallery-plus';
+
   /// Solar icon `gallery-favourite`, renamed to `gallery-favorite`.
   @Deprecated("'gallery-favourite' was renamed to 'gallery-favorite' upstream. "
       "Use SolarIcons.galleryFavorite instead.")
@@ -4884,6 +5363,16 @@ class SolarIcons {
   @Deprecated("'globus' was renamed to 'globe' upstream. "
       "Use SolarIcons.globe instead.")
   static const String globus = 'globe';
+
+  /// Solar icon `grid-2x2-add`, renamed to `grid-2x2-plus`.
+  @Deprecated("'grid-2x2-add' was renamed to 'grid-2x2-plus' upstream. "
+      "Use SolarIcons.grid2x2Plus instead.")
+  static const String grid2x2Add = 'grid-2x2-plus';
+
+  /// Solar icon `grid-2x2-close`, renamed to `grid-2x2-x`.
+  @Deprecated("'grid-2x2-close' was renamed to 'grid-2x2-x' upstream. "
+      "Use SolarIcons.grid2x2X instead.")
+  static const String grid2x2Close = 'grid-2x2-x';
 
   /// Solar icon `heart-broken`, renamed to `heart-crack`.
   @Deprecated("'heart-broken' was renamed to 'heart-crack' upstream. "
@@ -4962,6 +5451,11 @@ class SolarIcons {
       "'map-point-favourite' was renamed to 'map-point-favorite' upstream. "
       "Use SolarIcons.mapPointFavorite instead.")
   static const String mapPointFavourite = 'map-point-favorite';
+
+  /// Solar icon `map-point-remove`, renamed to `map-point-minus`.
+  @Deprecated("'map-point-remove' was renamed to 'map-point-minus' upstream. "
+      "Use SolarIcons.mapPointMinus instead.")
+  static const String mapPointRemove = 'map-point-minus';
 
   /// Solar icon `mask-happly`, renamed to `mask-happy`.
   @Deprecated("'mask-happly' was renamed to 'mask-happy' upstream. "
@@ -5054,6 +5548,12 @@ class SolarIcons {
       "Use SolarIcons.roundedMagnifierZoomOut instead.")
   static const String roundedMagniferZoomOut = 'rounded-magnifier-zoom-out';
 
+  /// Solar icon `rounded-magnifier-close`, renamed to `rounded-magnifier-x`.
+  @Deprecated(
+      "'rounded-magnifier-close' was renamed to 'rounded-magnifier-x' upstream. "
+      "Use SolarIcons.roundedMagnifierX instead.")
+  static const String roundedMagnifierClose = 'rounded-magnifier-x';
+
   /// Solar icon `sidebar`, renamed to `panel-text-right`.
   @Deprecated("'sidebar' was renamed to 'panel-text-right' upstream. "
       "Use SolarIcons.panelTextRight instead.")
@@ -5121,6 +5621,11 @@ class SolarIcons {
       "Use SolarIcons.scale instead.")
   static const String weigher = 'scale';
 
+  /// Solar icon `widget-add`, renamed to `widget-plus`.
+  @Deprecated("'widget-add' was renamed to 'widget-plus' upstream. "
+      "Use SolarIcons.widgetPlus instead.")
+  static const String widgetAdd = 'widget-plus';
+
   /// Solar icon `winrar`, renamed to `win-rar`.
   @Deprecated("'winrar' was renamed to 'win-rar' upstream. "
       "Use SolarIcons.winRar instead.")
@@ -5131,7 +5636,7 @@ class SolarIcons {
       "Use SolarIcons.fileZip instead.")
   static const String zipFile = 'file-zip';
 
-  /// Every icon in the set, sorted alphabetically (1,578 entries).
+  /// Every icon in the set, sorted alphabetically (1,721 entries).
   ///
   /// Retired names are excluded — see [legacyAliases].
   static const List<String> all = <String>[
@@ -5152,11 +5657,13 @@ class SolarIcons {
     'airbuds-left',
     'airbuds-remove',
     'airbuds-right',
+    'airbuds-x',
     'airplane',
     'alarm',
-    'alarm-add',
+    'alarm-minus',
     'alarm-pause',
     'alarm-play',
+    'alarm-plus',
     'alarm-remove',
     'alarm-sleep',
     'alarm-turn-off',
@@ -5182,8 +5689,10 @@ class SolarIcons {
     'archive-down-minimalistic',
     'archive-minimalistic',
     'archive-minimalistic-close',
+    'archive-minimalistic-x',
     'archive-up',
     'archive-up-minimalistic',
+    'archive-x',
     'armchair',
     'armchair-2',
     'arrow-down',
@@ -5224,14 +5733,18 @@ class SolarIcons {
     'bag-music',
     'bag-music-2',
     'bag-smile',
+    'bag-x',
     'balloon',
     'balls',
     'bank',
     'banknote',
     'banknote-2',
+    'banknote-check',
+    'banknote-x',
     'bar-chair',
     'barcode',
     'barcode-scan',
+    'baseball',
     'basketball',
     'bath',
     'battery-charge',
@@ -5248,9 +5761,14 @@ class SolarIcons {
     'bedside-table-3',
     'bedside-table-4',
     'bell',
+    'bell-check',
+    'bell-minus',
     'bell-off',
+    'bell-plus',
     'bell-ring',
+    'bell-x',
     'benzene-ring',
+    'biceps-flexed',
     'bicycle',
     'bicycling',
     'bicycling-round',
@@ -5259,7 +5777,9 @@ class SolarIcons {
     'bill-check',
     'bill-cross',
     'bill-list',
+    'bill-x',
     'binoculars',
+    'bird',
     'bitcoin',
     'black-hole',
     'black-hole-2',
@@ -5288,7 +5808,13 @@ class SolarIcons {
     'book-2',
     'book-bookmark',
     'book-bookmark-minimalistic',
+    'book-check',
+    'book-lock',
     'book-minimalistic',
+    'book-minus',
+    'book-plus',
+    'book-search',
+    'book-x',
     'bookmark',
     'bookmark-check',
     'bookmark-circle',
@@ -5301,10 +5827,15 @@ class SolarIcons {
     'bookmark-x',
     'boombox',
     'bot',
+    'bot-off',
+    'bot-plus',
+    'bot-x',
     'bottle',
+    'bow-arrow',
     'bowling',
     'box',
     'box-minimalistic',
+    'boxing-glove',
     'braces',
     'brackets',
     'brain',
@@ -5314,23 +5845,25 @@ class SolarIcons {
     'brush-cross-pen',
     'bug',
     'bug-minimalistic',
+    'bug-off',
     'buildings',
     'buildings-2',
     'buildings-3',
     'burger',
     'bus',
+    'butterfly',
     'cake',
     'calculator',
     'calculator-minimalistic',
     'calendar',
-    'calendar-add',
     'calendar-check',
-    'calendar-close',
     'calendar-date',
     'calendar-mark',
     'calendar-minimalistic',
+    'calendar-plus',
     'calendar-range',
     'calendar-search',
+    'calendar-x',
     'call-cancel',
     'call-cancel-rounded',
     'call-chat',
@@ -5343,6 +5876,7 @@ class SolarIcons {
     'camera-add',
     'camera-minimalistic',
     'camera-off',
+    'camera-plus',
     'camera-rotate',
     'camera-square',
     'car',
@@ -5367,6 +5901,7 @@ class SolarIcons {
     'cart-large-4',
     'cart-large-minimalistic',
     'cart-plus',
+    'cart-x',
     'case',
     'case-minimalistic',
     'case-round',
@@ -5387,7 +5922,6 @@ class SolarIcons {
     'chart-square',
     'chart-square-2',
     'chat-round',
-    'chat-round-add',
     'chat-round-call',
     'chat-round-check',
     'chat-round-close',
@@ -5397,12 +5931,14 @@ class SolarIcons {
     'chat-round-line',
     'chat-round-money',
     'chat-round-off',
+    'chat-round-plus',
     'chat-round-question-mark',
     'chat-round-quote',
     'chat-round-replay',
     'chat-round-unread',
     'chat-round-video',
     'chat-round-warning',
+    'chat-round-x',
     'chat-square',
     'chat-square-2',
     'chat-square-add',
@@ -5415,11 +5951,13 @@ class SolarIcons {
     'chat-square-like',
     'chat-square-line',
     'chat-square-off',
+    'chat-square-plus',
     'chat-square-question-mark',
     'chat-square-quote',
     'chat-square-replay',
     'chat-square-unread',
     'chat-square-warning',
+    'chat-square-x',
     'check',
     'check-circle',
     'check-read',
@@ -5453,7 +5991,6 @@ class SolarIcons {
     'clapperboard-play',
     'clapperboard-text',
     'clipboard',
-    'clipboard-add',
     'clipboard-check',
     'clipboard-clock',
     'clipboard-copy',
@@ -5461,9 +5998,12 @@ class SolarIcons {
     'clipboard-list',
     'clipboard-minus',
     'clipboard-paste',
+    'clipboard-pen',
+    'clipboard-plus',
     'clipboard-remove',
     'clipboard-text',
     'clipboard-type',
+    'clipboard-x',
     'clock-circle',
     'clock-square',
     'close',
@@ -5475,7 +6015,7 @@ class SolarIcons {
     'cloud-bolt',
     'cloud-bolt-minimalistic',
     'cloud-check',
-    'cloud-cross',
+    'cloud-cog',
     'cloud-download',
     'cloud-minus',
     'cloud-off',
@@ -5487,9 +6027,11 @@ class SolarIcons {
     'cloud-storm',
     'cloud-sun',
     'cloud-sun-2',
+    'cloud-sync',
     'cloud-upload',
     'cloud-waterdrop',
     'cloud-waterdrops',
+    'cloud-x',
     'clouds',
     'cloudy-moon',
     'code',
@@ -5517,10 +6059,10 @@ class SolarIcons {
     'contrast',
     'cookie',
     'copy',
-    'copy-add',
     'copy-check',
-    'copy-close',
     'copy-minus',
+    'copy-plus',
+    'copy-x',
     'copyright',
     'corkscrew',
     'cosmetic',
@@ -5529,6 +6071,7 @@ class SolarIcons {
     'cpu',
     'cpu-bolt',
     'creative-commons',
+    'cricket',
     'crop',
     'crop-minimalistic',
     'crown',
@@ -5549,6 +6092,11 @@ class SolarIcons {
     'danger-square',
     'danger-triangle',
     'database',
+    'database-check',
+    'database-minus',
+    'database-plus',
+    'database-search',
+    'database-x',
     'delivery',
     'devices',
     'diagram-down',
@@ -5556,6 +6104,8 @@ class SolarIcons {
     'dialog',
     'dialog-2',
     'diamond',
+    'diamond-minus',
+    'diamond-plus',
     'dice',
     'diploma',
     'diploma-verified',
@@ -5572,6 +6122,7 @@ class SolarIcons {
     'document-text',
     'documents',
     'documents-minimalistic',
+    'dog',
     'dollar',
     'dollar-minimalistic',
     'donut',
@@ -5624,17 +6175,18 @@ class SolarIcons {
     'facemask-circle',
     'facemask-square',
     'factory',
+    'feather',
     'feed',
     'ferris-wheel',
     'figma',
     'file',
-    'file-add',
     'file-audio',
     'file-badge',
     'file-braces',
     'file-chart',
     'file-chart-2',
     'file-check',
+    'file-clock',
     'file-cloud',
     'file-code',
     'file-cog',
@@ -5648,6 +6200,7 @@ class SolarIcons {
     'file-minus',
     'file-pen',
     'file-play',
+    'file-plus',
     'file-question-mark',
     'file-remove',
     'file-right',
@@ -5664,21 +6217,26 @@ class SolarIcons {
     'file-user',
     'file-video-camera',
     'file-warning',
+    'file-x',
     'file-zip',
     'filter',
     'filter-close',
+    'filter-x',
     'filters',
     'fingerprint',
     'fire',
     'fire-minimalistic',
     'fire-square',
     'fish',
+    'fishing-rod',
     'flag',
     'flag-2',
+    'flag-checkered',
     'flag-off',
     'flame',
     'flash-drive',
     'flashlight',
+    'flashlight-off',
     'flashlight-on',
     'flask',
     'flat-brush',
@@ -5704,10 +6262,12 @@ class SolarIcons {
     'folder-git',
     'folder-kanban',
     'folder-lock',
+    'folder-minus',
     'folder-open',
     'folder-output',
     'folder-path-connect',
     'folder-pen',
+    'folder-plus',
     'folder-search',
     'folder-security',
     'folder-symlink',
@@ -5715,9 +6275,11 @@ class SolarIcons {
     'folder-tree',
     'folder-up',
     'folder-with-files',
+    'folder-x',
     'folder-zip',
     'folders',
     'football',
+    'footprints',
     'forbidden',
     'forbidden-circle',
     'fork-knife',
@@ -5732,7 +6294,6 @@ class SolarIcons {
     'full-screen-circle',
     'full-screen-square',
     'gallery',
-    'gallery-add',
     'gallery-check',
     'gallery-circle',
     'gallery-download',
@@ -5740,10 +6301,12 @@ class SolarIcons {
     'gallery-favorite',
     'gallery-minimalistic',
     'gallery-off',
+    'gallery-plus',
     'gallery-remove',
     'gallery-round',
     'gallery-send',
     'gallery-wide',
+    'gallery-x',
     'gameboy',
     'gamepad',
     'gamepad-charge',
@@ -5757,6 +6320,8 @@ class SolarIcons {
     'ghost-smile',
     'gift',
     'git-branch',
+    'git-branch-minus',
+    'git-branch-plus',
     'git-commit',
     'git-diff',
     'git-fork',
@@ -5766,6 +6331,10 @@ class SolarIcons {
     'glasses',
     'global',
     'globe',
+    'globe-check',
+    'globe-lock',
+    'globe-off',
+    'globe-x',
     'golf',
     'gps',
     'gradient',
@@ -5776,9 +6345,9 @@ class SolarIcons {
     'graph-new-up',
     'graph-up',
     'grid-2x2',
-    'grid-2x2-add',
     'grid-2x2-check',
-    'grid-2x2-close',
+    'grid-2x2-plus',
+    'grid-2x2-x',
     'grid-3x2',
     'grid-3x3',
     'grip',
@@ -5807,11 +6376,13 @@ class SolarIcons {
     'heart-angle',
     'heart-crack',
     'heart-lock',
+    'heart-minus',
     'heart-off',
     'heart-pulse',
     'heart-pulse-2',
     'heart-shine',
     'heart-unlock',
+    'heart-x',
     'hearts',
     'help',
     'high-definition',
@@ -5823,12 +6394,14 @@ class SolarIcons {
     'history',
     'history-2',
     'history-3',
+    'hockey',
     'home',
     'home-2',
     'home-add',
     'home-add-angle',
     'home-angle',
     'home-angle-2',
+    'home-plus',
     'home-smile',
     'home-smile-angle',
     'home-wi-fi',
@@ -5856,9 +6429,12 @@ class SolarIcons {
     'intersect-minimalistic',
     'jar-of-pills',
     'jar-of-pills-2',
+    'jump-rope',
     'justice-scale',
     'kanban',
     'kanban-square',
+    'kayak',
+    'kettlebell',
     'key',
     'key-minimalistic',
     'key-minimalistic-2',
@@ -5868,6 +6444,7 @@ class SolarIcons {
     'key-square',
     'key-square-2',
     'keyboard',
+    'keyboard-off',
     'kick-scooter',
     'ladle',
     'lamp',
@@ -5881,6 +6458,8 @@ class SolarIcons {
     'layers-arrow-down',
     'layers-arrow-up',
     'layers-minimalistic',
+    'layers-minus',
+    'layers-plus',
     'layout-freeform',
     'layout-list',
     'leaf',
@@ -5929,6 +6508,7 @@ class SolarIcons {
     'list-up',
     'list-up-minimalistic',
     'list-vertical',
+    'list-x',
     'loader',
     'lock',
     'lock-keyhole',
@@ -5954,6 +6534,7 @@ class SolarIcons {
     'magnifier-check',
     'magnifier-close',
     'magnifier-slash',
+    'magnifier-x',
     'magnifier-zoom-in',
     'magnifier-zoom-out',
     'mailbox',
@@ -5963,12 +6544,15 @@ class SolarIcons {
     'map-arrow-right',
     'map-arrow-square',
     'map-arrow-up',
+    'map-minus',
+    'map-plus',
     'map-point',
     'map-point-add',
     'map-point-favorite',
     'map-point-hospital',
+    'map-point-minus',
     'map-point-off',
-    'map-point-remove',
+    'map-point-plus',
     'map-point-rotate',
     'map-point-school',
     'map-point-search',
@@ -5991,6 +6575,7 @@ class SolarIcons {
     'meditation',
     'meditation-round',
     'megaphone',
+    'megaphone-off',
     'men',
     'mention-circle',
     'mention-square',
@@ -6012,6 +6597,7 @@ class SolarIcons {
     'minimalistic-magnifier-check',
     'minimalistic-magnifier-close',
     'minimalistic-magnifier-slash',
+    'minimalistic-magnifier-x',
     'minimalistic-magnifier-zoom-in',
     'minimalistic-magnifier-zoom-out',
     'minimize',
@@ -6030,8 +6616,11 @@ class SolarIcons {
     'money-roll',
     'monitor',
     'monitor-camera',
+    'monitor-check',
+    'monitor-cog',
     'monitor-off',
     'monitor-smartphone',
+    'monitor-x',
     'moon',
     'moon-fog',
     'moon-sleep',
@@ -6040,6 +6629,7 @@ class SolarIcons {
     'mouse',
     'mouse-circle',
     'mouse-minimalistic',
+    'mouse-off',
     'move',
     'move-3d',
     'move-circle',
@@ -6069,15 +6659,18 @@ class SolarIcons {
     'notes',
     'notes-minimalistic',
     'notification-lines-remove',
+    'notification-lines-x',
     'notification-remove',
     'notification-unread',
     'notification-unread-lines',
+    'notification-x',
     'object-scan',
     'opacity',
     'outgoing-call',
     'outgoing-call-rounded',
     'oven-mitts',
     'oven-mitts-minimalistic',
+    'owl',
     'paint-brush',
     'paint-bucket',
     'paint-roller',
@@ -6118,10 +6711,12 @@ class SolarIcons {
     'pause',
     'pause-circle',
     'paw',
+    'paw-print',
     'pen',
     'pen-2',
     'pen-new-round',
     'pen-new-square',
+    'pen-off',
     'pen-tool',
     'people-nearby',
     'percent',
@@ -6141,6 +6736,8 @@ class SolarIcons {
     'pin',
     'pin-circle',
     'pin-list',
+    'pin-off',
+    'ping-pong',
     'pip',
     'pip-2',
     'pipette',
@@ -6175,7 +6772,9 @@ class SolarIcons {
     'presentation-graph',
     'printer',
     'printer-2',
+    'printer-check',
     'printer-minimalistic',
+    'printer-x',
     'programming',
     'projector',
     'pulse',
@@ -6192,11 +6791,13 @@ class SolarIcons {
     'quote',
     'quote-circle',
     'quote-square',
+    'rabbit',
     'radar',
     'radar-2',
     'radial-blur',
     'radio',
     'radio-minimalistic',
+    'radio-off',
     'ranking',
     'receive-square',
     'receive-twice-square',
@@ -6210,6 +6811,7 @@ class SolarIcons {
     'reel-2',
     'refresh',
     'refresh-circle',
+    'refresh-off',
     'refresh-square',
     'remote-controller',
     'remote-controller-2',
@@ -6218,18 +6820,24 @@ class SolarIcons {
     'reorder',
     'reorder-2',
     'repeat',
+    'repeat-off',
     'repeat-one',
     'repeat-one-minimalistic',
     'reply',
     'reply-2',
     'restart',
     'restart-circle',
+    'restart-off',
     'restart-square',
     'revote',
     'rewind-10-seconds-back',
     'rewind-10-seconds-forward',
     'rewind-15-seconds-back',
     'rewind-15-seconds-forward',
+    'rewind-20-seconds-back',
+    'rewind-20-seconds-forward',
+    'rewind-30-seconds-back',
+    'rewind-30-seconds-forward',
     'rewind-5-seconds-back',
     'rewind-5-seconds-forward',
     'rewind-back',
@@ -6268,11 +6876,12 @@ class SolarIcons {
     'rounded-magnifier',
     'rounded-magnifier-bug',
     'rounded-magnifier-check',
-    'rounded-magnifier-close',
     'rounded-magnifier-slash',
+    'rounded-magnifier-x',
     'rounded-magnifier-zoom-in',
     'rounded-magnifier-zoom-out',
     'route',
+    'route-off',
     'routing',
     'routing-2',
     'routing-3',
@@ -6306,6 +6915,7 @@ class SolarIcons {
     'scissors-square',
     'scooter',
     'screen-share',
+    'screen-share-off',
     'screencast',
     'screencast-2',
     'sd-card',
@@ -6316,11 +6926,16 @@ class SolarIcons {
     'separator-vertical',
     'server',
     'server-2',
+    'server-check',
+    'server-cog',
     'server-minimalistic',
+    'server-off',
     'server-path',
+    'server-plus',
     'server-square',
     'server-square-cloud',
     'server-square-update',
+    'server-x',
     'settings',
     'settings-minimalistic',
     'shadow',
@@ -6330,9 +6945,11 @@ class SolarIcons {
     'sheet',
     'shield',
     'shield-check',
+    'shield-cog',
     'shield-cross',
     'shield-keyhole',
     'shield-keyhole-minimalistic',
+    'shield-lock',
     'shield-minimalistic',
     'shield-minus',
     'shield-network',
@@ -6342,6 +6959,7 @@ class SolarIcons {
     'shield-up',
     'shield-user',
     'shield-warning',
+    'shield-x',
     'ship',
     'shock-absorber',
     'shop',
@@ -6364,6 +6982,7 @@ class SolarIcons {
     'skateboard',
     'skateboarding',
     'skateboarding-round',
+    'skiing',
     'skip-next',
     'skip-previous',
     'skirt',
@@ -6394,6 +7013,7 @@ class SolarIcons {
     'smartphone-vibration',
     'smile-circle',
     'smile-square',
+    'snail',
     'snowflake',
     'socket',
     'sofa',
@@ -6416,6 +7036,8 @@ class SolarIcons {
     'speedometer-low',
     'speedometer-max',
     'speedometer-middle',
+    'sport-field',
+    'sport-shoe',
     'sprout',
     'square-academic-cap',
     'square-academic-cap-2',
@@ -6448,22 +7070,27 @@ class SolarIcons {
     'square-top-up',
     'square-transfer-horizontal',
     'square-transfer-vertical',
+    'squirrel',
     'ssd-round',
     'ssd-square',
     'star',
     'star-2',
     'star-angle',
+    'star-check',
     'star-circle',
     'star-fall',
     'star-fall-2',
     'star-fall-minimalistic',
     'star-fall-minimalistic-2',
     'star-half',
+    'star-minus',
     'star-off',
+    'star-plus',
     'star-rainbow',
     'star-ring',
     'star-rings',
     'star-shine',
+    'star-x',
     'stars',
     'stars-2',
     'stars-line',
@@ -6505,6 +7132,7 @@ class SolarIcons {
     'suspension-bolt',
     'suspension-cross',
     'swimming',
+    'swimming-pool',
     'syringe',
     't-shirt',
     'table',
@@ -6517,13 +7145,16 @@ class SolarIcons {
     'tablet',
     'tag',
     'tag-horizontal',
+    'tag-plus',
     'tag-price',
+    'tag-x',
     'target',
     'tea-cup',
     'telescope',
     'temperature',
     'tennis',
     'tennis-2',
+    'tennis-racket',
     'test-tube',
     'test-tube-minimalistic',
     'text-align-center',
@@ -6552,8 +7183,12 @@ class SolarIcons {
     'thermometer',
     'three-squares',
     'ticket',
+    'ticket-check',
+    'ticket-minus',
+    'ticket-plus',
     'ticket-sale',
     'ticket-star',
+    'ticket-x',
     'to-pip',
     'toggle-left',
     'toggle-right',
@@ -6589,11 +7224,13 @@ class SolarIcons {
     'turntable',
     'turntable-minimalistic',
     'turntable-music-note',
+    'turtle',
     'tv',
     'ufo',
     'ufo-2',
     'ufo-3',
     'umbrella',
+    'umbrella-off',
     'undo-left',
     'undo-left-round',
     'undo-left-round-square',
@@ -6621,6 +7258,7 @@ class SolarIcons {
     'user-check',
     'user-check-rounded',
     'user-circle',
+    'user-cog',
     'user-cross',
     'user-cross-rounded',
     'user-hand-up',
@@ -6628,13 +7266,17 @@ class SolarIcons {
     'user-heart',
     'user-heart-rounded',
     'user-id',
+    'user-lock',
     'user-minus',
     'user-minus-rounded',
+    'user-pen',
     'user-plus',
     'user-plus-rounded',
     'user-rounded',
+    'user-search',
     'user-speak',
     'user-speak-rounded',
+    'user-x',
     'users-group-rounded',
     'users-group-two-rounded',
     'vanity',
@@ -6652,6 +7294,7 @@ class SolarIcons {
     'videocamera',
     'videocamera-add',
     'videocamera-off',
+    'videocamera-plus',
     'videocamera-record',
     'vinyl',
     'vinyl-record',
@@ -6662,6 +7305,7 @@ class SolarIcons {
     'volume-cross',
     'volume-knob',
     'volume-loud',
+    'volume-off',
     'volume-small',
     'walking',
     'walking-round',
@@ -6685,6 +7329,7 @@ class SolarIcons {
     'wheel',
     'wheel-angle',
     'whisk',
+    'whistle',
     'wi-fi',
     'wi-fi-cog',
     'wi-fi-cross',
@@ -6695,13 +7340,14 @@ class SolarIcons {
     'wi-fi-router',
     'wi-fi-router-minimalistic',
     'wi-fi-router-round',
+    'wi-fi-x',
     'widget',
     'widget-2',
     'widget-3',
     'widget-4',
     'widget-5',
     'widget-6',
-    'widget-add',
+    'widget-plus',
     'win-rar',
     'wind',
     'window-frame',
@@ -6711,38 +7357,52 @@ class SolarIcons {
     'women',
     'workflow',
     'wrench',
+    'wrench-off',
     'xxx',
     'yen',
+    'yoga-mat',
   ];
 
   /// Maps each retired icon name to its current replacement.
   ///
   /// [SolarIcon] consults this map so raw strings such as
   /// `SolarIcon('magnifer')` keep resolving after the rename.
-  /// (68 entries.)
+  /// (83 entries.)
   static const Map<String, String> legacyAliases = <String, String>{
     '4k': 'four-k',
     'accumulator': 'car-battery',
+    'alarm-add': 'alarm-plus',
     'align-horizonta-spacing': 'align-horizontal-spacing',
     'archive-down-minimlistic': 'archive-down-minimalistic',
     'archive-up-minimlistic': 'archive-up-minimalistic',
     'bell-bing': 'bell-ring',
     'bone-broken': 'bone-fracture',
+    'calendar-add': 'calendar-plus',
+    'calendar-close': 'calendar-x',
     'card-recive': 'card-receive',
     'chat-dots': 'chat-square-dots',
     'chat-line': 'chat-square-line',
+    'chat-round-add': 'chat-round-plus',
     'chat-unread': 'chat-square-unread',
+    'clipboard-add': 'clipboard-plus',
+    'cloud-cross': 'cloud-x',
     'cloud-file': 'file-cloud',
     'code-file': 'file-code',
     'colour-tuneing': 'colour-tuning',
     'condicioner': 'conditioner',
     'condicioner-2': 'conditioner-2',
+    'copy-add': 'copy-plus',
+    'copy-close': 'copy-x',
     'figma-file': 'file-figma',
+    'file-add': 'file-plus',
     'file-favourite': 'file-favorite',
     'folder-favourite-bookmark': 'folder-favorite-bookmark',
     'folder-favourite-star': 'folder-favorite-star',
+    'gallery-add': 'gallery-plus',
     'gallery-favourite': 'gallery-favorite',
     'globus': 'globe',
+    'grid-2x2-add': 'grid-2x2-plus',
+    'grid-2x2-close': 'grid-2x2-x',
     'heart-broken': 'heart-crack',
     'home-wifi': 'home-wi-fi',
     'home-wifi-angle': 'home-wi-fi-angle',
@@ -6758,6 +7418,7 @@ class SolarIcons {
     'magnifer-zoom-in': 'magnifier-zoom-in',
     'magnifer-zoom-out': 'magnifier-zoom-out',
     'map-point-favourite': 'map-point-favorite',
+    'map-point-remove': 'map-point-minus',
     'mask-happly': 'mask-happy',
     'minimalistic-magnifer': 'minimalistic-magnifier',
     'minimalistic-magnifer-bug': 'minimalistic-magnifier-bug',
@@ -6774,6 +7435,7 @@ class SolarIcons {
     'rounded-magnifer-bug': 'rounded-magnifier-bug',
     'rounded-magnifer-zoom-in': 'rounded-magnifier-zoom-in',
     'rounded-magnifer-zoom-out': 'rounded-magnifier-zoom-out',
+    'rounded-magnifier-close': 'rounded-magnifier-x',
     'sidebar': 'panel-text-right',
     'sidebar-close': 'panel-right-close',
     'sidebar-minimalistic': 'panel-right',
@@ -6787,6 +7449,7 @@ class SolarIcons {
     'ticker-star': 'ticket-star',
     'wad-of-money': 'money-roll',
     'weigher': 'scale',
+    'widget-add': 'widget-plus',
     'winrar': 'win-rar',
     'zip-file': 'file-zip',
   };
@@ -6823,9 +7486,11 @@ class SolarIcons {
       'double-alt-arrow-up',
       'refresh',
       'refresh-circle',
+      'refresh-off',
       'refresh-square',
       'restart',
       'restart-circle',
+      'restart-off',
       'restart-square',
       'round-alt-arrow-down',
       'round-alt-arrow-left',
@@ -6928,6 +7593,7 @@ class SolarIcons {
       'reply-2',
       'scaling',
       'screen-share',
+      'screen-share-off',
       'send-square',
       'send-twice-square',
       'square-bottom-down',
@@ -7058,8 +7724,8 @@ class SolarIcons {
       'airbuds-charge',
       'airbuds-check',
       'airbuds-left',
-      'airbuds-remove',
       'airbuds-right',
+      'airbuds-x',
       'binoculars',
       'bluetooth',
       'bluetooth-circle',
@@ -7068,6 +7734,9 @@ class SolarIcons {
       'bluetooth-wave',
       'boombox',
       'bot',
+      'bot-off',
+      'bot-plus',
+      'bot-x',
       'cassette',
       'cassette-2',
       'cloud-storage',
@@ -7089,6 +7758,7 @@ class SolarIcons {
       'headphones-square-sound',
       'i-phone',
       'keyboard',
+      'keyboard-off',
       'laptop',
       'laptop-2',
       'laptop-3',
@@ -7100,28 +7770,40 @@ class SolarIcons {
       'lightning',
       'monitor',
       'monitor-camera',
+      'monitor-check',
+      'monitor-cog',
       'monitor-off',
       'monitor-smartphone',
+      'monitor-x',
       'mouse',
       'mouse-circle',
       'mouse-minimalistic',
+      'mouse-off',
       'plug',
       'plug-circle',
       'printer',
       'printer-2',
+      'printer-check',
       'printer-minimalistic',
+      'printer-x',
       'projector',
       'radio',
       'radio-minimalistic',
+      'radio-off',
       'scale',
       'sd-card',
       'server',
       'server-2',
+      'server-check',
+      'server-cog',
       'server-minimalistic',
+      'server-off',
       'server-path',
+      'server-plus',
       'server-square',
       'server-square-cloud',
       'server-square-update',
+      'server-x',
       'sim-card',
       'sim-card-minimalistic',
       'sim-cards',
@@ -7171,13 +7853,13 @@ class SolarIcons {
     ],
     'Files': <String>[
       'file',
-      'file-add',
       'file-audio',
       'file-badge',
       'file-braces',
       'file-chart',
       'file-chart-2',
       'file-check',
+      'file-clock',
       'file-cloud',
       'file-code',
       'file-cog',
@@ -7191,8 +7873,8 @@ class SolarIcons {
       'file-minus',
       'file-pen',
       'file-play',
+      'file-plus',
       'file-question-mark',
-      'file-remove',
       'file-right',
       'file-search',
       'file-send',
@@ -7207,6 +7889,7 @@ class SolarIcons {
       'file-user',
       'file-video-camera',
       'file-warning',
+      'file-x',
       'file-zip',
       'sheet',
     ],
@@ -7228,10 +7911,12 @@ class SolarIcons {
       'folder-git',
       'folder-kanban',
       'folder-lock',
+      'folder-minus',
       'folder-open',
       'folder-output',
       'folder-path-connect',
       'folder-pen',
+      'folder-plus',
       'folder-search',
       'folder-security',
       'folder-symlink',
@@ -7239,6 +7924,7 @@ class SolarIcons {
       'folder-tree',
       'folder-up',
       'folder-with-files',
+      'folder-x',
       'folder-zip',
       'folders',
       'move-to-folder',
@@ -7323,12 +8009,15 @@ class SolarIcons {
       'brackets',
       'bug',
       'bug-minimalistic',
+      'bug-off',
       'code',
       'code-2',
       'code-circle',
       'code-square',
       'command',
       'git-branch',
+      'git-branch-minus',
+      'git-branch-plus',
       'git-commit',
       'git-diff',
       'git-fork',
@@ -7381,7 +8070,6 @@ class SolarIcons {
       'variable-square',
       'wi-fi',
       'wi-fi-cog',
-      'wi-fi-cross',
       'wi-fi-high',
       'wi-fi-low',
       'wi-fi-none',
@@ -7389,6 +8077,7 @@ class SolarIcons {
       'wi-fi-router',
       'wi-fi-router-minimalistic',
       'wi-fi-router-round',
+      'wi-fi-x',
       'window-frame',
       'workflow',
     ],
@@ -7398,9 +8087,11 @@ class SolarIcons {
       'heart-angle',
       'heart-crack',
       'heart-lock',
+      'heart-minus',
       'heart-off',
       'heart-shine',
       'heart-unlock',
+      'heart-x',
       'hearts',
       'like',
       'medal-ribbon',
@@ -7410,9 +8101,13 @@ class SolarIcons {
       'medal-star-circle',
       'medal-star-square',
       'star',
+      'star-check',
       'star-half',
+      'star-minus',
       'star-off',
+      'star-plus',
       'star-shine',
+      'star-x',
     ],
     'List': <String>[
       'bill-2',
@@ -7427,7 +8122,6 @@ class SolarIcons {
       'list-check-minimalistic',
       'list-collapse',
       'list-collapse-minimalistic',
-      'list-cross',
       'list-cross-minimalistic',
       'list-down',
       'list-down-minimalistic',
@@ -7446,6 +8140,7 @@ class SolarIcons {
       'list-up',
       'list-up-minimalistic',
       'list-vertical',
+      'list-x',
       'playlist',
       'playlist-2',
       'playlist-minimalistic',
@@ -7464,6 +8159,10 @@ class SolarIcons {
       'compass-square',
       'global',
       'globe',
+      'globe-check',
+      'globe-lock',
+      'globe-off',
+      'globe-x',
       'gps',
       'map',
       'map-arrow-down',
@@ -7471,12 +8170,14 @@ class SolarIcons {
       'map-arrow-right',
       'map-arrow-square',
       'map-arrow-up',
+      'map-minus',
+      'map-plus',
       'map-point',
-      'map-point-add',
       'map-point-favorite',
       'map-point-hospital',
+      'map-point-minus',
       'map-point-off',
-      'map-point-remove',
+      'map-point-plus',
       'map-point-rotate',
       'map-point-school',
       'map-point-search',
@@ -7487,6 +8188,7 @@ class SolarIcons {
       'radar',
       'radar-2',
       'route',
+      'route-off',
       'routing',
       'routing-2',
       'routing-3',
@@ -7535,38 +8237,38 @@ class SolarIcons {
     ],
     'Messages': <String>[
       'chat-round',
-      'chat-round-add',
       'chat-round-call',
       'chat-round-check',
-      'chat-round-close',
       'chat-round-code',
       'chat-round-dots',
       'chat-round-like',
       'chat-round-line',
       'chat-round-money',
       'chat-round-off',
+      'chat-round-plus',
       'chat-round-question-mark',
       'chat-round-quote',
       'chat-round-replay',
       'chat-round-unread',
       'chat-round-video',
       'chat-round-warning',
+      'chat-round-x',
       'chat-square',
-      'chat-square-add',
       'chat-square-arrow',
       'chat-square-call',
       'chat-square-check',
-      'chat-square-close',
       'chat-square-code',
       'chat-square-dots',
       'chat-square-like',
       'chat-square-line',
       'chat-square-off',
+      'chat-square-plus',
       'chat-square-question-mark',
       'chat-square-quote',
       'chat-square-replay',
       'chat-square-unread',
       'chat-square-warning',
+      'chat-square-x',
       'check-read',
       'dialog',
       'dialog-2',
@@ -7591,6 +8293,7 @@ class SolarIcons {
       'pen-2',
       'pen-new-round',
       'pen-new-square',
+      'pen-off',
       'plane',
       'plane-2',
       'plane-3',
@@ -7601,10 +8304,12 @@ class SolarIcons {
     'Money': <String>[
       'banknote',
       'banknote-2',
+      'banknote-check',
+      'banknote-x',
       'bill',
       'bill-check',
-      'bill-cross',
       'bill-list',
+      'bill-x',
       'bitcoin',
       'card',
       'card-2',
@@ -7631,10 +8336,16 @@ class SolarIcons {
       'sale-square',
       'tag',
       'tag-horizontal',
+      'tag-plus',
       'tag-price',
+      'tag-x',
       'ticket',
+      'ticket-check',
+      'ticket-minus',
+      'ticket-plus',
       'ticket-sale',
       'ticket-star',
+      'ticket-x',
       'verified-check',
       'wallet',
       'wallet-2',
@@ -7642,7 +8353,11 @@ class SolarIcons {
       'yen',
     ],
     'Nature': <String>[
+      'bird',
       'bonfire',
+      'butterfly',
+      'dog',
+      'feather',
       'fire',
       'fire-minimalistic',
       'fire-square',
@@ -7651,24 +8366,29 @@ class SolarIcons {
       'flower',
       'leaf',
       'mountains',
+      'owl',
+      'paw-print',
+      'rabbit',
+      'snail',
       'sprout',
+      'squirrel',
       'suitcase',
       'suitcase-lines',
       'suitcase-tag',
       'tree',
+      'turtle',
     ],
     'Notes': <String>[
       'archive',
       'archive-check',
-      'archive-close',
       'archive-down',
       'archive-down-minimalistic',
       'archive-minimalistic',
-      'archive-minimalistic-close',
+      'archive-minimalistic-x',
       'archive-up',
       'archive-up-minimalistic',
+      'archive-x',
       'clipboard',
-      'clipboard-add',
       'clipboard-check',
       'clipboard-clock',
       'clipboard-copy',
@@ -7676,9 +8396,11 @@ class SolarIcons {
       'clipboard-list',
       'clipboard-minus',
       'clipboard-paste',
-      'clipboard-remove',
+      'clipboard-pen',
+      'clipboard-plus',
       'clipboard-text',
       'clipboard-type',
+      'clipboard-x',
       'document',
       'document-add',
       'document-medicine',
@@ -7691,12 +8413,16 @@ class SolarIcons {
     ],
     'Notifications': <String>[
       'bell',
+      'bell-check',
+      'bell-minus',
       'bell-off',
+      'bell-plus',
       'bell-ring',
-      'notification-lines-remove',
-      'notification-remove',
+      'bell-x',
+      'notification-lines-x',
       'notification-unread',
       'notification-unread-lines',
+      'notification-x',
     ],
     'Parts': <String>[
       'airplane',
@@ -7731,7 +8457,13 @@ class SolarIcons {
       'book-2',
       'book-bookmark',
       'book-bookmark-minimalistic',
+      'book-check',
+      'book-lock',
       'book-minimalistic',
+      'book-minus',
+      'book-plus',
+      'book-search',
+      'book-x',
       'bookmark',
       'bookmark-check',
       'bookmark-circle',
@@ -7765,22 +8497,22 @@ class SolarIcons {
       'magnifier',
       'magnifier-bug',
       'magnifier-check',
-      'magnifier-close',
       'magnifier-slash',
+      'magnifier-x',
       'magnifier-zoom-in',
       'magnifier-zoom-out',
       'minimalistic-magnifier',
       'minimalistic-magnifier-bug',
       'minimalistic-magnifier-check',
-      'minimalistic-magnifier-close',
       'minimalistic-magnifier-slash',
+      'minimalistic-magnifier-x',
       'minimalistic-magnifier-zoom-in',
       'minimalistic-magnifier-zoom-out',
       'rounded-magnifier',
       'rounded-magnifier-bug',
       'rounded-magnifier-check',
-      'rounded-magnifier-close',
       'rounded-magnifier-slash',
+      'rounded-magnifier-x',
       'rounded-magnifier-zoom-in',
       'rounded-magnifier-zoom-out',
     ],
@@ -7822,9 +8554,10 @@ class SolarIcons {
       'scanner-2',
       'shield',
       'shield-check',
-      'shield-cross',
+      'shield-cog',
       'shield-keyhole',
       'shield-keyhole-minimalistic',
+      'shield-lock',
       'shield-minimalistic',
       'shield-minus',
       'shield-network',
@@ -7834,6 +8567,7 @@ class SolarIcons {
       'shield-up',
       'shield-user',
       'shield-warning',
+      'shield-x',
       'siren',
       'siren-rounded',
     ],
@@ -7844,9 +8578,9 @@ class SolarIcons {
       'columns-4',
       'container',
       'grid-2x2',
-      'grid-2x2-add',
       'grid-2x2-check',
-      'grid-2x2-close',
+      'grid-2x2-plus',
+      'grid-2x2-x',
       'grid-3x2',
       'grid-3x3',
       'layout-freeform',
@@ -7873,8 +8607,9 @@ class SolarIcons {
       'widget-4',
       'widget-5',
       'widget-6',
-      'widget-add',
+      'widget-plus',
       'wrench',
+      'wrench-off',
     ],
     'Shopping': <String>[
       'bag',
@@ -7883,49 +8618,62 @@ class SolarIcons {
       'bag-4',
       'bag-5',
       'bag-check',
-      'bag-cross',
       'bag-heart',
       'bag-music',
       'bag-music-2',
       'bag-smile',
+      'bag-x',
       'cart',
       'cart-2',
       'cart-3',
       'cart-4',
       'cart-5',
       'cart-check',
-      'cart-cross',
       'cart-large',
       'cart-large-2',
       'cart-large-3',
       'cart-large-4',
       'cart-large-minimalistic',
       'cart-plus',
+      'cart-x',
       'shop',
       'shop-2',
       'shop-minimalistic',
     ],
     'Sports': <String>[
       'balls',
+      'baseball',
       'basketball',
+      'biceps-flexed',
       'bicycling',
       'bicycling-round',
       'body-shape',
       'body-shape-minimalistic',
+      'bow-arrow',
       'bowling',
+      'boxing-glove',
+      'cricket',
       'dumbbell',
       'dumbbell-large',
       'dumbbell-large-minimalistic',
       'dumbbell-small',
       'dumbbells',
       'dumbbells-2',
+      'fishing-rod',
+      'flag-checkered',
       'football',
+      'footprints',
       'golf',
       'hiking',
       'hiking-minimalistic',
       'hiking-round',
+      'hockey',
+      'jump-rope',
+      'kayak',
+      'kettlebell',
       'meditation',
       'meditation-round',
+      'ping-pong',
       'ranking',
       'rugby',
       'running',
@@ -7934,11 +8682,16 @@ class SolarIcons {
       'skateboard',
       'skateboarding',
       'skateboarding-round',
+      'skiing',
+      'sport-field',
+      'sport-shoe',
       'stretching',
       'stretching-round',
       'swimming',
+      'swimming-pool',
       'tennis',
       'tennis-2',
+      'tennis-racket',
       'treadmill',
       'treadmill-round',
       'volleyball',
@@ -7947,6 +8700,8 @@ class SolarIcons {
       'walking-round',
       'water',
       'water-sun',
+      'whistle',
+      'yoga-mat',
     ],
     'Text Formatting': <String>[
       'backspace',
@@ -7997,21 +8752,21 @@ class SolarIcons {
     ],
     'Time': <String>[
       'alarm',
-      'alarm-add',
+      'alarm-minus',
       'alarm-pause',
       'alarm-play',
-      'alarm-remove',
+      'alarm-plus',
       'alarm-sleep',
       'alarm-turn-off',
       'calendar',
-      'calendar-add',
       'calendar-check',
-      'calendar-close',
       'calendar-date',
       'calendar-mark',
       'calendar-minimalistic',
+      'calendar-plus',
       'calendar-range',
       'calendar-search',
+      'calendar-x',
       'clock-circle',
       'clock-square',
       'history',
@@ -8061,6 +8816,8 @@ class SolarIcons {
       'layers-arrow-down',
       'layers-arrow-up',
       'layers-minimalistic',
+      'layers-minus',
+      'layers-plus',
       'mirror-left',
       'mirror-right',
       'noise-square',
@@ -8128,10 +8885,10 @@ class SolarIcons {
       'confetti',
       'confetti-minimalistic',
       'copy',
-      'copy-add',
       'copy-check',
-      'copy-close',
       'copy-minus',
+      'copy-plus',
+      'copy-x',
       'copyright',
       'cosmetic',
       'creative-commons',
@@ -8151,8 +8908,15 @@ class SolarIcons {
       'danger-square',
       'danger-triangle',
       'database',
+      'database-check',
+      'database-minus',
+      'database-plus',
+      'database-search',
+      'database-x',
       'delivery',
       'diamond',
+      'diamond-minus',
+      'diamond-plus',
       'dice',
       'divide',
       'equal',
@@ -8162,11 +8926,12 @@ class SolarIcons {
       'ferris-wheel',
       'figma',
       'filter',
-      'filter-close',
+      'filter-x',
       'flag',
       'flag-2',
       'flag-off',
       'flashlight',
+      'flashlight-off',
       'flashlight-on',
       'forbidden',
       'forbidden-circle',
@@ -8188,10 +8953,10 @@ class SolarIcons {
       'high-quality',
       'home',
       'home-2',
-      'home-add',
       'home-add-angle',
       'home-angle',
       'home-angle-2',
+      'home-plus',
       'home-smile',
       'home-smile-angle',
       'home-wi-fi',
@@ -8208,6 +8973,7 @@ class SolarIcons {
       'mask-sad',
       'masks',
       'megaphone',
+      'megaphone-off',
       'mention-circle',
       'mention-square',
       'menu-dots',
@@ -8225,6 +8991,7 @@ class SolarIcons {
       'pin',
       'pin-circle',
       'pin-list',
+      'pin-off',
       'plate',
       'posts-carousel-horizontal',
       'posts-carousel-vertical',
@@ -8266,6 +9033,7 @@ class SolarIcons {
       'trash-bin-minimalistic-2',
       'trash-bin-trash',
       'umbrella',
+      'umbrella-off',
       'waterdrop',
       'win-rar',
       'xxx',
@@ -8277,29 +9045,33 @@ class SolarIcons {
       'user-check',
       'user-check-rounded',
       'user-circle',
-      'user-cross',
+      'user-cog',
       'user-cross-rounded',
       'user-hand-up',
       'user-hands',
       'user-heart',
       'user-heart-rounded',
       'user-id',
+      'user-lock',
       'user-minus',
       'user-minus-rounded',
+      'user-pen',
       'user-plus',
       'user-plus-rounded',
       'user-rounded',
+      'user-search',
       'user-speak',
       'user-speak-rounded',
+      'user-x',
       'users-group-rounded',
       'users-group-two-rounded',
     ],
     'Video': <String>[
       'album',
       'camera',
-      'camera-add',
       'camera-minimalistic',
       'camera-off',
+      'camera-plus',
       'camera-rotate',
       'camera-square',
       'clapperboard',
@@ -8312,7 +9084,6 @@ class SolarIcons {
       'full-screen-circle',
       'full-screen-square',
       'gallery',
-      'gallery-add',
       'gallery-check',
       'gallery-circle',
       'gallery-download',
@@ -8320,10 +9091,11 @@ class SolarIcons {
       'gallery-favorite',
       'gallery-minimalistic',
       'gallery-off',
-      'gallery-remove',
+      'gallery-plus',
       'gallery-round',
       'gallery-send',
       'gallery-wide',
+      'gallery-x',
       'library',
       'microphone',
       'microphone-2',
@@ -8362,12 +9134,17 @@ class SolarIcons {
       'reel',
       'reel-2',
       'repeat',
+      'repeat-off',
       'repeat-one',
       'repeat-one-minimalistic',
       'rewind-10-seconds-back',
       'rewind-10-seconds-forward',
       'rewind-15-seconds-back',
       'rewind-15-seconds-forward',
+      'rewind-20-seconds-back',
+      'rewind-20-seconds-forward',
+      'rewind-30-seconds-back',
+      'rewind-30-seconds-forward',
       'rewind-5-seconds-back',
       'rewind-5-seconds-forward',
       'rewind-back',
@@ -8395,14 +9172,14 @@ class SolarIcons {
       'video-frame-replace',
       'video-library',
       'videocamera',
-      'videocamera-add',
       'videocamera-off',
+      'videocamera-plus',
       'videocamera-record',
       'vinyl',
       'vinyl-record',
       'volume',
-      'volume-cross',
       'volume-loud',
+      'volume-off',
       'volume-small',
       'wallpaper',
       'webcam',
@@ -8413,7 +9190,7 @@ class SolarIcons {
       'cloud-bolt',
       'cloud-bolt-minimalistic',
       'cloud-check',
-      'cloud-cross',
+      'cloud-cog',
       'cloud-download',
       'cloud-minus',
       'cloud-off',
@@ -8424,9 +9201,11 @@ class SolarIcons {
       'cloud-storm',
       'cloud-sun',
       'cloud-sun-2',
+      'cloud-sync',
       'cloud-upload',
       'cloud-waterdrop',
       'cloud-waterdrops',
+      'cloud-x',
       'clouds',
       'cloudy-moon',
       'fog',
