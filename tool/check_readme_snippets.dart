@@ -1,5 +1,5 @@
-// Fails if any ```dart block in README.md does not analyze cleanly against
-// the package.
+// Fails if any ```dart block in README.md or doc/*.md does not analyze
+// cleanly against the package.
 //
 //     dart run tool/check_readme_snippets.dart [--keep]
 //
@@ -102,9 +102,12 @@ class _HostState extends State<_Host> {
 ''';
 
 class _Block {
-  _Block(this.startLine, this.lines, this.marker);
+  _Block(this.doc, this.startLine, this.lines, this.marker);
 
-  /// 1-based README line of the first code line.
+  /// The Markdown file the block came from, e.g. `README.md`.
+  final String doc;
+
+  /// 1-based line of the first code line in [doc].
   final int startLine;
   final List<String> lines;
   final String? marker;
@@ -117,7 +120,7 @@ class _Line {
   final int? source;
 }
 
-List<_Block> _extract(List<String> readme) {
+List<_Block> _extract(String doc, List<String> readme) {
   final blocks = <_Block>[];
   for (var i = 0; i < readme.length; i++) {
     if (readme[i].trim() != '```dart') continue;
@@ -134,7 +137,7 @@ List<_Block> _extract(List<String> readme) {
       body.add(readme[k]);
       k++;
     }
-    blocks.add(_Block(i + 2, body, marker));
+    blocks.add(_Block(doc, i + 2, body, marker));
     i = k;
   }
   return blocks;
@@ -201,7 +204,8 @@ List<_Line> _render(_Block block) {
   }
 
   final out = <_Line>[
-    _Line('// Generated from README.md line ${block.startLine}. Do not edit.'),
+    _Line('// Generated from ${block.doc} line ${block.startLine}. '
+        'Do not edit.'),
     _Line('// ignore_for_file: type=lint, unused_import, unused_element, '
         'unused_field, unused_local_variable, dead_code'),
     ...imports,
@@ -252,8 +256,21 @@ Future<void> main(List<String> args) async {
 
 Future<int> _run(List<String> args) async {
   final keep = args.contains('--keep');
-  final readme = File('README.md').readAsLinesSync();
-  final blocks = _extract(readme);
+  final docDir = Directory('doc');
+  final docs = [
+    'README.md',
+    if (docDir.existsSync())
+      ...(docDir
+          .listSync()
+          .whereType<File>()
+          .map((f) => 'doc/${f.uri.pathSegments.last}')
+          .where((p) => p.endsWith('.md'))
+          .toList()
+        ..sort()),
+  ];
+  final blocks = [
+    for (final doc in docs) ..._extract(doc, File(doc).readAsLinesSync()),
+  ];
 
   final dir = Directory(_pkgDir);
   if (dir.existsSync()) dir.deleteSync(recursive: true);
@@ -264,6 +281,7 @@ Future<int> _run(List<String> args) async {
   File('$_outDir/_stubs.dart').writeAsStringSync(_stubs);
 
   final sources = <String, List<_Line>>{};
+  final docOf = <String, String>{};
   final deprecatedOk = <String>{};
   var skipped = 0;
   for (final (i, block) in blocks.indexed) {
@@ -272,13 +290,14 @@ Future<int> _run(List<String> args) async {
       continue;
     }
     if (block.marker != null && block.marker != 'deprecated-ok') {
-      stderr.writeln('README.md:${block.startLine - 1}: unknown snippet '
+      stderr.writeln('${block.doc}:${block.startLine - 1}: unknown snippet '
           'marker "${block.marker}"');
       return 2;
     }
-    final file = 'snippet_${(i + 1).toString().padLeft(2, '0')}.dart';
+    final file = 'snippet_${(i + 1).toString().padLeft(3, '0')}.dart';
     final lines = _render(block);
     sources[file] = lines;
+    docOf[file] = block.doc;
     if (block.marker == 'deprecated-ok') deprecatedOk.add(file);
     File('$_outDir/$file')
         .writeAsStringSync('${lines.map((l) => l.text).join('\n')}\n');
@@ -316,30 +335,31 @@ Future<int> _run(List<String> args) async {
     final src = lines != null && lineNo >= 1 && lineNo <= lines.length
         ? lines[lineNo - 1].source
         : null;
-    // A deprecation only matters on a line the README wrote. The shared
+    // A deprecation only matters on a line the docs wrote. The shared
     // imports and stubs this tool adds are not examples, and Flutter
     // deprecating them (material.dart since 3.47) says nothing about the
-    // README.
+    // docs.
     if (deprecated && src == null) continue;
-    final where = src != null ? 'README.md:$src' : '$_outDir/$file:$lineNo';
+    final where =
+        src != null ? '${docOf[file]}:$src' : '$_outDir/$file:$lineNo';
     failures.add('$where: $code: ${f.sublist(7).join('|')}');
   }
 
   if (!keep) dir.deleteSync(recursive: true);
 
-  stdout.writeln('README dart blocks: ${blocks.length} found, '
+  stdout.writeln('Dart blocks in ${docs.join(', ')}: ${blocks.length} found, '
       '${sources.length} analyzed, $skipped skipped.');
   if (result.exitCode > 3) {
     stderr.writeln('dart analyze failed to run:\n${result.stderr}');
     return 1;
   }
   if (failures.isEmpty) {
-    stdout.writeln('All README snippets analyze cleanly.');
+    stdout.writeln('All documentation snippets analyze cleanly.');
     return 0;
   }
   for (final f in failures) {
     stdout.writeln(f);
   }
-  stdout.writeln('${failures.length} problem(s) in README snippets.');
+  stdout.writeln('${failures.length} problem(s) in documentation snippets.');
   return 1;
 }
