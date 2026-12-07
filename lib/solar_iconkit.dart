@@ -1,7 +1,7 @@
 /// Solar icon kit for Flutter.
 ///
 /// 1,721 icons across 6 native styles: linear, outline, broken, bold,
-/// line-duotone, bold-duotone. Sourced from the Solar icon set (MIT licensed).
+/// line-duotone, bold-duotone. Icons: Solar by 480 Design (CC BY 4.0).
 ///
 /// ## Quick start
 ///
@@ -16,6 +16,7 @@
 /// )
 /// ```
 ///
+/// Package code is MIT; the icons are CC BY 4.0 and need attribution.
 /// See the package README for full documentation.
 library;
 

@@ -1157,20 +1157,20 @@ Breaking changes require coordinated upgrades across every consumer. Prefer addi
 
 ## License and attribution
 
-- **Icons.** The Solar icon set is © 480 Design, released under the [MIT License](https://opensource.org/licenses/MIT). This package redistributes the SVGs unmodified.
+- **Icons.** The Solar icon set is by [480 Design](https://www.figma.com/community/file/1166831539721848736), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Commercial use is allowed; attribution is required. This package redistributes the drawings unaltered, minified with SVGO and split into one file per icon and style. See `NOTICE`.
 - **Package code.** MIT License. See `LICENSE`.
 
-When shipping an application that uses `solar_iconkit`, include the following attribution in your licenses/about screen:
+When shipping an application that uses `solar_iconkit`, credit the icons somewhere users can see it, such as your licenses or about screen:
 
-> Icons: Solar by 480 Design, licensed under the MIT License.
+> Icons: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Flutter's `showLicensePage()` automatically picks up `LICENSE` files from every dependency and displays them together — no additional integration is needed on the consumer side.
+Flutter's `showLicensePage()` collects every dependency's `LICENSE` file, and this package's `LICENSE` includes the Solar notice, so the licenses page covers it with no extra work.
 
 ---
 
 ## Support
 
-`solar_iconkit` is MIT-licensed and will always be free. If it saved you time in your Flutter project, a coffee helps me keep it updated, add features to the [icon browser](https://solar-icons-web.vercel.app), and build more open-source tools for the Flutter community.
+`solar_iconkit` is free and open source, and always will be. If it saved you time in your Flutter project, a coffee helps me keep it updated, add features to the [icon browser](https://solar-icons-web.vercel.app), and build more open-source tools for the Flutter community.
 
 [![Support on Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sovanken)
 
