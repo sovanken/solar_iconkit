@@ -4,6 +4,20 @@ All notable changes to this package are documented here. The format loosely
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the
 package uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.1] — 2026-12-07
+
+Documentation only. No code, icon or API changes.
+
+- **README rewritten around what a new user needs:** install, the
+  widget, styles and theming first; reference material moved to
+  `doc/api.md`, `doc/recipes.md`, `doc/advanced.md` and
+  `doc/migration.md`.
+- **Links to the companion site:** the icon browser with search by
+  meaning, the docs with live previews, and the MCP server that lets AI
+  coding tools find icons.
+- **Every Dart example in the README and `doc/` is now compiled in CI**
+  against the package, so the docs cannot drift from the code.
+
 ## [2.2.0] — 2026-12-07
 
 Upstream sync to `@iconify-json/solar` 1.2.18: **1,578 → 1,721 icons**.
